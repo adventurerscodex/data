@@ -1,0 +1,78 @@
+{
+  "license": {
+    "license": [
+      "The System Reference Document 5.2.1 (“SRD 5.2.1”) is provided to you free of charge by Wizards of the Coast LLC (“Wizards”) under the terms of the Creative Commons Attribution 4.0 International License (“CC-BY-4.0”). You are free to use the content in this document in any manner permitted under CC-BY-4.0, provided that you include the following attribution statement in any of your work:",
+      "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode."
+    ]
+  },
+  "values": {
+    "Ability Score Improvement": {
+      "name": "Ability Score Improvement",
+      "description": "Prerequisite: Level 4+\n\nIncrease one ability score of your choice by 2, or increase two ability scores of your choice by 1. This feat can’t increase an ability score above 20.\n\n* Repeatable. You can take this feat more than once.\n"
+    },
+    "Alert": {
+      "name": "Alert",
+      "description": "You gain the following benefits.\n\n* Initiative Proficiency. When you roll Initiative, you can add your Proficiency Bonus to the roll.\n\n* Initiative Swap. Immediately after you roll Initiative, you can swap your Initiative with the Initiative of one willing ally in the same combat. You can’t make this swap if you or the ally has the Incapacitated condition.\n"
+    },
+    "Archery": {
+      "name": "Archery",
+      "description": "Prerequisite: Fighting Style Feature\n\nYou gain a +2 bonus to attack rolls you make with Ranged weapons.\n"
+    },
+    "Boon of Combat Prowess": {
+      "name": "Boon of Combat Prowess",
+      "description": "Prerequisite: Level 19+\n\nYou gain the following benefits.\n\n* Ability Score Increase. Increase one ability score of your choice by 1, to a maximum of 30.\n\n* Peerless Aim. When you miss with an attack roll, you can hit instead. Once you use this benefit, you can’t use it again until the start of your next turn.\n"
+    },
+    "Boon of Dimensional Travel": {
+      "name": "Boon of Dimensional Travel",
+      "description": "Prerequisite: Level 19+\n\nYou gain the following benefits.\n\n* Ability Score Increase. Increase one ability score of your choice by 1, to a maximum of 30.\n\n* Blink Steps. Immediately after you take the Attack action or the Magic action, you can teleport up to 30 feet to an unoccupied space you can see.\n"
+    },
+    "Boon of Fate": {
+      "name": "Boon of Fate",
+      "description": "Prerequisite: Level 19+\n\nYou gain the following benefits.\n\n* Ability Score Increase. Increase one ability score of your choice by 1, to a maximum of 30.\n\n* Improve Fate. When you or another creature within 60 feet of you succeeds on or fails a D20 Test, you can roll 2d4 and apply the total rolled as a bonus or penalty to the d20 roll. Once you use this benefit, you can’t use it again until you roll Initiative or finish a Short or Long Rest.\n"
+    },
+    "Boon of Irresistible Offense": {
+      "name": "Boon of Irresistible Offense",
+      "description": "Prerequisite: Level 19+\n\nYou gain the following benefits.\n\n* Ability Score Increase. Increase your Strength or Dexterity score by 1, to a maximum of 30.\n\n* Overcome Defenses. The Bludgeoning, Piercing, and Slashing damage you deal always ignores Resistance.\n\n* Overwhelming Strike. When you roll a 20 on the d20 for an attack roll, you can deal extra damage to the target equal to the ability score increased by this feat. The extra damage’s type is the same as the attack’s type.\n"
+    },
+    "Boon of Spell Recall": {
+      "name": "Boon of Spell Recall",
+      "description": "Prerequisite: Level 19+, Spellcasting Feature\n\nYou gain the following benefits.\n\n* Ability Score Increase. Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 30.\n\n* Free Casting. Whenever you cast a spell with a level 1–4 spell slot, roll 1d4. If the number you roll is the same as the slot’s level, the slot isn’t expended.\n"
+    },
+    "Boon of Truesight": {
+      "name": "Boon of Truesight",
+      "description": "Prerequisite: Level 19+\n\nYou gain the following benefits.\n\n* Ability Score Increase. Increase one ability score of your choice by 1, to a maximum of 30.\n\n* Truesight. You have Truesight with a range of 60 feet.\n"
+    },
+    "Boon of the Night Spirit": {
+      "name": "Boon of the Night Spirit",
+      "description": "Prerequisite: Level 19+\n\nYou gain the following benefits.\n\n* Ability Score Increase. Increase one ability score of your choice by 1, to a maximum of 30.\n\n* Merge with Shadows. While within Dim Light or Darkness, you can give yourself the Invisible condition as a Bonus Action. The condition ends on you immediately after you take an action, a Bonus Action, or a Reaction.\n\n* Shadowy Form. While within Dim Light or Darkness, you have Resistance to all damage except Psychic and Radiant.\n"
+    },
+    "Defense": {
+      "name": "Defense",
+      "description": "Prerequisite: Fighting Style Feature\n\nWhile you’re wearing Light, Medium, or Heavy ar - mor, you gain a +1 bonus to Armor Class.\n"
+    },
+    "Grappler": {
+      "name": "Grappler",
+      "description": "Prerequisite: Level 4+, Strength or Dexterity 13+\n\nYou gain the following benefits.\n\n* Ability Score Increase. Increase your Strength or Dexterity score by 1, to a maximum of 20.\n\n* Punch and Grab. When you hit a creature with an Unarmed Strike as part of the Attack action on your turn, you can use both the Damage and the Grapple option. You can use this benefit only once per turn.\n\n* Attack Advantage. You have Advantage on attack rolls against a creature Grappled by you.\n\n* Fast Wrestler. You don’t have to spend extra movement to move a creature Grappled by you if the creature is your size or smaller.\n"
+    },
+    "Great Weapon Fighting": {
+      "name": "Great Weapon Fighting",
+      "description": "Prerequisite: Fighting Style Feature\n\nWhen you roll damage for an attack you make with a Melee weapon that you are holding with two hands, you can treat any 1 or 2 on a damage die as a 3. The weapon must have the Two-Handed or Versa- tile property to gain this benefit.\n"
+    },
+    "Magic Initiate": {
+      "name": "Magic Initiate",
+      "description": "You gain the following benefits.\n\n* Two Cantrips. You learn two cantrips of your choice from the Cleric, Druid, or Wizard spell list. Intelligence, Wisdom, or Charisma is your spellcasting ability for this feat’s spells (choose when you select this feat).\n\n* Level 1 Spell. Choose a level 1 spell from the same list you selected for this feat’s cantrips. You always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have.\n\n* Spell Change. Whenever you gain a new level, you can replace one of the spells you chose for this feat with a different spell of the same level from the chosen spell list.\n\n* Repeatable. You can take this feat more than once, but you must choose a different spell list each time.\n"
+    },
+    "Savage Attacker": {
+      "name": "Savage Attacker",
+      "description": "You’ve trained to deal particularly damaging strikes. Once per turn when you hit a target with a weapon, you can roll the weapon’s damage dice twice and use either roll against the target.\n"
+    },
+    "Skilled": {
+      "name": "Skilled",
+      "description": "You gain proficiency in any combination of three skills or tools of your choice.\n\n* Repeatable. You can take this feat more than once.\n"
+    },
+    "Two-Weapon Fighting": {
+      "name": "Two-Weapon Fighting",
+      "description": "Prerequisite: Fighting Style Feature\n\nWhen you make an extra attack as a result of using a weapon that has the Light property, you can add your ability modifier to the damage of that attack if you aren’t already adding it to the damage.\n"
+    }
+  }
+}

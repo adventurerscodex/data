@@ -1,0 +1,227 @@
+x"Acid Arrow": {
+    x"castingTime": "1 action",
+    x"components": "V, S, M",
+    "damage": "4d4",
+    "damageType": "acid",
+    x"description": "A shimmering green arrow streaks toward a target within range and bursts in a spray of acid. Make a ranged spell attack against the target. On a hit, the target takes 4d4 acid damage immediately and 2d4 acid damage at the end of its next turn. On a miss, the arrow splashes the target with acid for half as much of the initial damage and no damage at the end of its next turn.\n\nAt Higher Levels. When you cast this spell using a spell slot of 3rd level or higher, the damage (both initial and later) increases by 1d4 for each slot level above 2nd.\n",
+    x"duration": "Instantaneous",
+    "isRitual": false,
+    x"level": 2,
+    x"materialComponents": "powdered rhubarb leaf and an adder's stomach",
+    x"name": "Acid Arrow",
+    x"range": "90 feet",
+    x"school": "Evocation",
+    "spellSaveAttribute": "",
+    "type": "Ranged Spell Attack"
+},
+
+
+
+Animated Object
+Huge or Smaller Construct, Unaligned
+AC 15
+HP 10 (Medium or smaller), 20 (Large), 40 (Huge)
+Speed 30 ft.
+MOD SAVE MOD SAVE MOD SAVE
+Str 16 +3 +3     dex 10 +0 +0 con 10 +0 +0int 3 −4 −4 WiS 3 −4 −4 chA 1 −5 −5
+Immunities Poison, Psychic; Charmed, Exhaustion,
+Frightened, Paralyzed, Poisoned
+Senses Blindsight 30 ft.; Passive Perception 6
+Languages Understands the languages you know
+CR None (XP 0; PB equals your Proficiency Bonus)
+Actions
+Slam. Melee Attack Roll: Bonus equals your spell attackmodifier, reach 5 ft. Hit: Force damage equal to 1d4+ 3 (Medium or smaller), 2d6 + 3 + your spellcastingability modifier (Large), or 2d12 + 3 + your spellcastingability modifier (Huge).
+
+Eldritch Blast
+Cantrip Evocation (Warlock)
+Casting Time:  Action`
+Range:  120 feet
+Components:  V, S
+Duration:  Instantaneous
+You hurl a beam of crackling energy. Make a rangedspell attack against one creature or object in range.
+On a hit, the target takes 1d10 Force damage. Cantrip Upgrade. The spell creates two beams atlevel 5, three beams at level 11, and four beams atlevel 17. You can direct the beams at the same targetor at different ones. Make a separate attack roll foreach beam.
+
+Elementalism
+Cantrip Transmutation (Druid, Sorcerer, Wizard)
+Casting Time:  Action
+Range:  30 feet
+Components:  V, S
+Duration:  Instantaneous
+You exert control over the elements, creating one ofthe following effects within range. Beckon Air. You create a breeze strong enough toripple cloth, stir dust, rustle leaves, and close opendoors and shutters, all in a 5-foot Cube. Doors andshutters being held open by someone or somethingaren’t affected. Beckon Earth. You create a thin shroud of dust orsand that covers surfaces in a 5-foot-square area, oryou cause a single word to appear in your handwrit -ing in a patch of dirt or sand. Beckon Fire. You create a thin cloud of harmlessembers and colored, scented smoke in a 5-foot Cube.
+You choose the color and scent, and the embers canlight candles, torches, or lamps in that area. Thesmoke’s scent lingers for 1 minute. Beckon Water. You create a spray of cool mist thatlightly dampens creatures and objects in a 5-foot
+Cube. Alternatively, you create 1 cup of clean watereither in an open container or on a surface, and thewater evaporates in 1 minute. Sculpt Element. You cause dirt, sand, fire, smoke,mist, or water that can fit in a 1-foot Cube to assumea crude shape (such as that of a creature) for 1 hour.
+
+Otherworldly Steed
+Large Celestial, Fey, or Fiend (Your Choice), Neutral
+AC 10 + 1 per spell level
+HP 5 + 10 per spell level (the steed has a number of Hit
+Dice [d10s] equal to the spell’s level)
+Speed 60 ft., Fly 60 ft. (requires level 4+ spell)
+MOD SAVE MOD SAVE MOD SAVE
+Str 18 +4 +4     dex 12 +1 +1 con 14 +2 +2int 6 −2 −2 WiS 12 +1 +1 chA 8 −1 −1
+Senses Passive Perception 11
+Languages Telepathy 1 mile (works only with you)
+CR None (XP 0; PB equals your Proficiency Bonus)
+Traits
+Life Bond. When you regain Hit Points from a level 1+spell, the steed regains the same number of Hit Points ifyou’re within 5 feet of it.
+Actions
+Otherworldly Slam. Melee Attack Roll: Bonus equalsyour spell attack modifier, reach 5 ft. Hit: 1d8 plus thespell’s level of Radiant (Celestial), Psychic (Fey), or Ne-crotic (Fiend) damage.
+Bonus Actions
+Fell Glare (Fiend Only; Recharges after a Long Rest).
+Wisdom Saving Throw: DC equals your spell save DC,one creature within 60 feet the steed can see. Failure:
+The target has the Frightened condition until the end ofyour next turn.
+Fey Step (Fey Only; Recharges after a Long Rest). Thesteed teleports, along with its rider, to an unoccupiedspace of your choice up to 60 feet away from itself.
+Healing Touch (Celestial Only; Recharges after a Long
+Rest). One creature within 5 feet of the steed regains anumber of Hit Points equal to 2d8 plus the spell’s level.
+
+Fire Bolt
+Cantrip Evocation (Sorcerer, Wizard)
+Casting Time:  Action
+Range:  120 feet
+Components:  V, S
+Duration:  Instantaneous
+You hurl a mote of fire at a creature or an objectwithin range. Make a ranged spell attack against thetarget. On a hit, the target takes 1d10 Fire damage.
+A flammable object hit by this spell starts burning ifit isn’t being worn or carried. Cantrip Upgrade. The damage increases by 1d10when you reach levels 5 (2d10), 11 (3d10), and 17(4d10).
+
+Giant Insect
+Large Beast, Unaligned
+AC 11 + the spell’s level
+HP 30 + 10 for each spell level above 4
+Speed 40 ft., Climb 40 ft., Fly 40 ft. (Wasp only)
+MOD SAVE MOD SAVE MOD SAVE
+Str 17 +3 +3     dex 13 +1 +1 con 15 +2 +2int 4 −3 −3 WiS 14 +2 +2 chA 3 −4 −4
+Senses Darkvision 60 ft.; Passive Perception 12
+Languages Understands the languages you know
+CR None (XP 0; PB equals your Proficiency Bonus)
+Traits
+Spider Climb. The insect can climb difficult surfaces,including along ceilings, without needing to make anability check.
+Actions
+Multiattack. The insect makes a number of attacksequal to half this spell’s level (round down).
+Poison Jab. Melee Attack Roll: Bonus equals your spellattack modifier, reach 10 ft. Hit: 1d6 + 3 plus the spell’slevel Piercing damage plus 1d4 Poison damage.
+Web Bolt (Spider Only). Ranged Attack Roll: Bonusequals your spell attack modifier, range 60 ft. Hit: 1d10+ 3 plus the spell’s level Bludgeoning damage, and thetarget’s Speed is reduced to 0 until the start of the in-sect’s next turn.
+Bonus Actions
+Venomous Spew (Centipede Only). Constitution Saving
+Throw: Your spell save DC, one creature the insect cansee within 10 feet. Failure: The target has the Poisonedcondition until the start of the insect’s next turn.
+
+Mage Hand
+Cantrip Conjuration (Bard, Sorcerer, Warlock, Wizard)
+Casting Time: Action
+Range: 30 feet
+Components: V, S
+Duration: 1 minute
+A spectral, floating hand appears at a point youchoose within range. The hand lasts for the dura-tion. The hand vanishes if it is ever more than 30feet away from you or if you cast this spell again. When you cast the spell, you can use the hand tomanipulate an object, open an unlocked door orcontainer, stow or retrieve an item from an opencontainer, or pour the contents out of a vial. As a Magic action on your later turns, you can con -trol the hand thus again. As part of that action, youcan move the hand up to 30 feet. The hand can’t attack, activate magic items, orcarry more than 10 pounds.
+
+Mending
+Cantrip Transmutation (Bard, Cleric, Druid, Sorcerer,
+Wizard)
+Casting Time:  1 minute
+Range:  Touch
+Components:  V, S, M (two lodestones)
+Duration:  Instantaneous
+This spell repairs a single break or tear in an objectyou touch, such as a broken chain link, two halves ofa broken key, a torn cloak, or a leaking wineskin. Aslong as the break or tear is no larger than 1 foot inany dimension, you mend it, leaving no trace of theformer damage. This spell can physically repair a magic item, butit can’t restore magic to such an object.
+Message
+Cantrip Transmutation (Bard, Druid, Sorcerer,
+Wizard)
+Casting Time:  Action
+Range:  120 feet
+Components:  S, M (a copper wire)
+Duration:  1 round149
+You point toward a creature within range andwhisper a message. The target (and only the target)hears the message and can reply in a whisper thatonly you can hear. You can cast this spell through solid objects if youare familiar with the target and know it is beyondthe barrier. Magical silence; 1 foot of stone, metal,or wood; or a thin sheet of lead blocks the spell.
+
+Minor Illusion
+Cantrip Illusion (Bard, Sorcerer, Warlock, Wizard)
+Casting Time:  Action
+Range:  30 feet
+Components:  S, M (a bit of fleece)
+Duration:  1 minute
+You create a sound or an image of an object withinrange that lasts for the duration. See the descrip -tions below for the effects of each. The illusion endsif you cast this spell again. If a creature takes a Study action to examine thesound or image, the creature can determine that itis an illusion with a successful Intelligence (Inves -tigation) check against your spell save DC. If a crea-ture discerns the illusion for what it is, the illusionbecomes faint to the creature. Sound. If you create a sound, its volume can rangefrom a whisper to a scream. It can be your voice,someone else’s voice, a lion’s roar, a beating ofdrums, or any other sound you choose. The soundcontinues unabated throughout the duration, or youcan make discrete sounds at different times beforethe spell ends. Image. If you create an image of an object—suchas a chair, muddy footprints, or a small chest—itmust be no larger than a 5-foot Cube. The imagecan’t create sound, light, smell, or any other sensoryeffect. Physical interaction with the image reveals itto be an illusion, since things can pass through it.
+
+"Plant Growth","3","Transmutation"	 (Bard, Druid, Ranger)
+Casting Time:  Action (Overgrowth) or8 hours (Enrichment)
+Range:  150 feet
+Components:  V, S
+Duration:  Instantaneous
+This spell channels vitality into plants. The castingtime you use determines whether the spell has the
+Overgrowth or the Enrichment effect below. Overgrowth. Choose a point within range. Allnormal plants in a 100-foot-radius Sphere centeredon that point become thick and overgrown. A crea-ture moving through that area must spend 4 feet ofmovement for every 1 foot it moves. You can excludeone or more areas of any size within the spell’s areafrom being affected. Enrichment. All plants in a half-mile radius cen -tered on a point within range become enriched for365 days. The plants yield twice the normal amountof food when harvested. They can benefit from onlyone Plant Growth per year.
+
+Ray of Frost
+Cantrip Evocation (Sorcerer, Wizard)
+Casting Time: Action
+Range: 60 feet
+Components:  V, S
+Duration:  Instantaneous
+A frigid beam of blue-white light streaks toward acreature within range. Make a ranged spell attackagainst the target. On a hit, it takes 1d8 Cold dam -age, and its Speed is reduced by 10 feet until thestart of your next turn. Cantrip Upgrade. The damage increases by 1d8when you reach levels 5 (2d8), 11 (3d8), and 17(4d8).158
+
+Shillelagh
+Cantrip Transmutation (Druid)
+Casting Time:  Bonus Action
+Range:  Self
+Components:  V, S, M (mistletoe)
+Duration:  1 minute
+A Club or Quarterstaff you are holding is imbuedwith nature’s power. For the duration, you can useyour spellcasting ability instead of Strength for theattack and damage rolls of melee attacks using thatweapon, and the weapon’s damage die becomesa d8. If the attack deals damage, it can be Forcedamage or the weapon’s normal damage type (yourchoice). The spell ends early if you cast it again or if you letgo of the weapon. Cantrip Upgrade. The damage die changes whenyou reach levels 5 (d10), 11 (d12), and 17 (2d6).
+
+Shocking Grasp
+Cantrip Evocation (Sorcerer, Wizard)
+Casting Time:  Action
+Range: Touch
+Components: V, S
+Duration: Instantaneous
+Lightning springs from you to a creature that youtry to touch. Make a melee spell attack against thetarget. On a hit, the target takes 1d8 Lightning dam -age, and it can’t make Opportunity Attacks until thestart of its next turn. Cantrip Upgrade. The damage increases by 1d8when you reach levels 5 (2d8), 11 (3d8), and 17(4d8).
+
+Spare the Dying
+Cantrip Necromancy (Cleric, Druid)
+Casting Time:  Action
+Range:  15 feet
+Components:  V, S
+Duration: Instantaneous
+Choose a creature within range that has 0 Hit Pointsand isn’t dead. The creature becomes Stable. Cantrip Upgrade. The range doubles when youreach levels 5 (30 feet), 11 (60 feet), and 17 (120feet).164
+
+Starry Wisp
+Cantrip Evocation (Bard, Druid)
+Casting Time:  Action
+Range: 60 feet
+Components:  V, S
+Duration:  Instantaneous
+You launch a mote of light at one creature or objectwithin range. Make a ranged spell attack against thetarget. On a hit, the target takes 1d8 Radiant dam -age, and until the end of your next turn, it emits Dim
+Light in a 10-foot radius and can’t benefit from the
+Invisible condition. Cantrip Upgrade. The damage increases by 1d8when you reach levels 5 (2d8), 11 (3d8), and 17(4d8).
+
+Draconic Spirit
+Large Dragon, Neutral
+AC 14 + the spell’s level
+HP 50 + 10 for each spell level above 5
+Speed 30 ft., Fly 60 ft., Swim 30 ft.
+MOD SAVE MOD SAVE MOD SAVE
+Str 19 +4 +4     dex 14 +2 +2 con 17 +3 +3int 10 +0 +0 WiS 14 +2 +2 chA 14 +2 +2
+Resistances Acid, Cold, Fire, Lightning, Poison
+Immunities Charmed, Frightened, Poisoned
+Senses Blindsight 30 ft., Darkvision 60 ft.;
+Passive Perception 12
+Languages Draconic, understands the languages you know
+CR None (XP 0; PB equals your Proficiency Bonus)
+Traits
+Shared Resistances. When you summon the spirit,choose one of its Resistances. You have Resistance tothe chosen damage type until the spell ends.
+Actions
+Multiattack. The spirit makes a number of Rend attacksequal to half the spell’s level (round down), and it uses
+Breath Weapon.
+Rend. Melee Attack Roll: Bonus equals your spell attackmodifier, reach 10 feet. Hit: 1d6 + 4 + the spell’s level
+Piercing damage.
+Breath Weapon. Dexterity Saving Throw: DC equalsyour spell save DC, each creature in a 30-foot Cone.
+Failure: 2d6 damage of a type this spirit has Resistanceto (your choice when you cast the spell). Success:
+Half damage.
+
+Vicious Mockery
+Cantrip Enchantment (Bard)
+Casting Time:  Action
+Range:  60 feet172
+Components:  V
+Duration:  Instantaneous
+You unleash a string of insults laced with subtleenchantments at one creature you can see or hearwithin range. The target must succeed on a Wisdomsaving throw or take 1d6 Psychic damage and have
+Disadvantage on the next attack roll it makes beforethe end of its next turn. Cantrip Upgrade. The damage increases by 1d6when you reach levels 5 (2d6), 11 (3d6), and 17(4d6).
+
+"Water Walk","3","Transmutation"	 (Cleric, Druid, Ranger, Sorcerer)
+Casting Time:  Action or Ritual
+Range:  30 feet174
+Components:  V, S, M (a piece of cork)
+Duration:  1 hour
+This spell grants the ability to move across any liquidsurface—such as water, acid, mud, snow, quicksand,or lava—as if it were harmless solid ground (crea-tures crossing molten lava can still take damagefrom the heat). Up to ten willing creatures of yourchoice within range gain this ability for the duration. An affected target must take a Bonus Action topass from the liquid’s surface into the liquid itselfand vice versa, but if the target falls into the liquid,the target passes through the surface into the liquidbelow.

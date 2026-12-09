@@ -1,0 +1,23 @@
+{
+  "feat_count": 17,
+  "note": "2024 chapter has 17 feats (4 Origin, 2 General, 4 Fighting Style, 7 Epic Boon); the 2010s file carried only 1 (Grappler). Category is not a v2 field; the Prerequisite is kept in the description.",
+  "log": [
+    "Alert (Origin): prereq='', bullets=2",
+    "Magic Initiate (Origin): prereq='', bullets=4",
+    "Savage Attacker (Origin): prereq='', bullets=0",
+    "Skilled (Origin): prereq='', bullets=1",
+    "Ability Score Improvement (General): prereq='Level 4+', bullets=1",
+    "Grappler (General): prereq='Level 4+, Strength or Dexterity 13+', bullets=4",
+    "Archery (Fighting Style): prereq='Fighting Style Feature', bullets=0",
+    "Defense (Fighting Style): prereq='Fighting Style Feature', bullets=0",
+    "Great Weapon Fighting (Fighting Style): prereq='Fighting Style Feature', bullets=0",
+    "Two-Weapon Fighting (Fighting Style): prereq='Fighting Style Feature', bullets=0",
+    "Boon of Combat Prowess (Epic Boon): prereq='Level 19+', bullets=2",
+    "Boon of Dimensional Travel (Epic Boon): prereq='Level 19+', bullets=2",
+    "Boon of Fate (Epic Boon): prereq='Level 19+', bullets=2",
+    "Boon of Irresistible Offense (Epic Boon): prereq='Level 19+', bullets=3",
+    "Boon of Spell Recall (Epic Boon): prereq='Level 19+, Spellcasting Feature', bullets=2",
+    "Boon of the Night Spirit (Epic Boon): prereq='Level 19+', bullets=3",
+    "Boon of Truesight (Epic Boon): prereq='Level 19+', bullets=2"
+  ]
+}

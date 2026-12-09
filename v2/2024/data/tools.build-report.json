@@ -1,0 +1,31 @@
+{
+  "tool_count": 37,
+  "order": "2024 print order, variants expanded in place of the Gaming Set / Musical Instrument parents",
+  "log": [
+    "'Alchemist’s Supplies': name kept verbatim from source",
+    "'Brewer’s Supplies': name kept verbatim from source",
+    "'Calligrapher’s Supplies': name kept verbatim from source",
+    "'Carpenter’s Tools': name kept verbatim from source",
+    "'Cartographer’s Tools': name kept verbatim from source",
+    "'Cobbler’s Tools': name kept verbatim from source",
+    "'Cook’s Utensils': name kept verbatim from source",
+    "'Glassblower’s Tools': name kept verbatim from source",
+    "'Jeweler’s Tools': name kept verbatim from source",
+    "'Leatherworker’s Tools': name kept verbatim from source",
+    "'Mason’s Tools': name kept verbatim from source",
+    "'Painter’s Supplies': name kept verbatim from source",
+    "'Potter’s Tools': name kept verbatim from source",
+    "'Smith’s Tools': name kept verbatim from source",
+    "'Tinker’s Tools': name kept verbatim from source",
+    "'Weaver’s Tools': name kept verbatim from source",
+    "'Woodcarver’s Tools': name kept verbatim from source",
+    "'Disguise Kit': name kept verbatim from source",
+    "'Forgery Kit': name kept verbatim from source",
+    "'Gaming Set' (parent) -> expanded to variants ['Dice', 'dragonchess', 'playing cards', 'three-dragon ante']",
+    "'Herbalism Kit': name kept verbatim from source",
+    "'Musical Instrument' (parent) -> expanded to variants ['Bagpipes', 'drum', 'dulcimer', 'flute', 'horn', 'lute', 'lyre', 'pan flute', 'shawm', 'viol']",
+    "'Navigator’s Tools': name kept verbatim from source",
+    "'Poisoner’s Kit': name kept verbatim from source",
+    "'Thieves’ Tools': name kept verbatim from source"
+  ]
+}

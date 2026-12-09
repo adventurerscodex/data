@@ -1,0 +1,21 @@
+{
+  "condition_count": 15,
+  "note": "names are the 2024 source's 15 conditions (adds Unconscious vs the 2010s 14); descriptions are the 2024 effect bullets (reworded vs the 2010s prose)",
+  "log": [
+    "Blinded: 2 effect bullet(s)",
+    "Charmed: 2 effect bullet(s)",
+    "Deafened: 1 effect bullet(s)",
+    "Exhaustion: 4 effect bullet(s)",
+    "Frightened: 2 effect bullet(s)",
+    "Grappled: 3 effect bullet(s)",
+    "Incapacitated: 4 effect bullet(s)",
+    "Invisible: 3 effect bullet(s)",
+    "Paralyzed: 5 effect bullet(s)",
+    "Petrified: 7 effect bullet(s)",
+    "Poisoned: 1 effect bullet(s)",
+    "Prone: 2 effect bullet(s)",
+    "Restrained: 3 effect bullet(s)",
+    "Stunned: 3 effect bullet(s)",
+    "Unconscious: 6 effect bullet(s)"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "license": {
+    "license": [
+      "The System Reference Document 5.2.1 (“SRD 5.2.1”) is provided to you free of charge by Wizards of the Coast LLC (“Wizards”) under the terms of the Creative Commons Attribution 4.0 International License (“CC-BY-4.0”). You are free to use the content in this document in any manner permitted under CC-BY-4.0, provided that you include the following attribution statement in any of your work:",
+      "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode."
+    ]
+  },
+  "values": {
+    "tools": [
+      "Alchemist’s supplies",
+      "Brewer’s supplies",
+      "Calligrapher’s supplies",
+      "Carpenter’s tools",
+      "Cartographer’s tools",
+      "Cobbler’s tools",
+      "Cook’s utensils",
+      "Glassblower’s tools",
+      "Jeweler’s tools",
+      "Leatherworker’s tools",
+      "Mason’s tools",
+      "Painter’s supplies",
+      "Potter’s tools",
+      "Smith’s tools",
+      "Tinker’s tools",
+      "Weaver’s tools",
+      "Woodcarver’s tools",
+      "Disguise kit",
+      "Forgery kit",
+      "Dice",
+      "Dragonchess",
+      "Playing cards",
+      "Three-dragon ante",
+      "Herbalism kit",
+      "Bagpipes",
+      "Drum",
+      "Dulcimer",
+      "Flute",
+      "Horn",
+      "Lute",
+      "Lyre",
+      "Pan flute",
+      "Shawm",
+      "Viol",
+      "Navigator’s tools",
+      "Poisoner’s kit",
+      "Thieves’ tools"
+    ]
+  }
+}

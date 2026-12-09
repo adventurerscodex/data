@@ -1,0 +1,580 @@
+{
+  "license": {
+    "license": [
+      "The System Reference Document 5.2.1 (“SRD 5.2.1”) is provided to you free of charge by Wizards of the Coast LLC (“Wizards”) under the terms of the Creative Commons Attribution 4.0 International License (“CC-BY-4.0”). You are free to use the content in this document in any manner permitted under CC-BY-4.0, provided that you include the following attribution statement in any of your work:",
+      "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode."
+    ]
+  },
+  "values": {
+    "Breastplate": {
+      "description": "",
+      "name": "Breastplate",
+      "type": "Armor"
+    },
+    "Chain mail": {
+      "description": "",
+      "name": "Chain mail",
+      "type": "Armor"
+    },
+    "Chain shirt": {
+      "description": "",
+      "name": "Chain shirt",
+      "type": "Armor"
+    },
+    "Half plate": {
+      "description": "",
+      "name": "Half plate",
+      "type": "Armor"
+    },
+    "Heavy Armor": {
+      "description": "",
+      "name": "Heavy Armor",
+      "type": "Armor"
+    },
+    "Hide": {
+      "description": "",
+      "name": "Hide",
+      "type": "Armor"
+    },
+    "Leather": {
+      "description": "",
+      "name": "Leather",
+      "type": "Armor"
+    },
+    "Light Armor": {
+      "description": "",
+      "name": "Light Armor",
+      "type": "Armor"
+    },
+    "Medium Armor": {
+      "description": "",
+      "name": "Medium Armor",
+      "type": "Armor"
+    },
+    "Padded": {
+      "description": "",
+      "name": "Padded",
+      "type": "Armor"
+    },
+    "Plate": {
+      "description": "",
+      "name": "Plate",
+      "type": "Armor"
+    },
+    "Ring mail": {
+      "description": "",
+      "name": "Ring mail",
+      "type": "Armor"
+    },
+    "Scale mail": {
+      "description": "",
+      "name": "Scale mail",
+      "type": "Armor"
+    },
+    "Shield": {
+      "description": "",
+      "name": "Shield",
+      "type": "Armor"
+    },
+    "Splint": {
+      "description": "",
+      "name": "Splint",
+      "type": "Armor"
+    },
+    "Studded leather": {
+      "description": "",
+      "name": "Studded leather",
+      "type": "Armor"
+    },
+    "Abyssal": {
+      "description": "",
+      "name": "Abyssal",
+      "type": "Languages"
+    },
+    "Celestial": {
+      "description": "",
+      "name": "Celestial",
+      "type": "Languages"
+    },
+    "Common": {
+      "description": "",
+      "name": "Common",
+      "type": "Languages"
+    },
+    "Common Sign Language": {
+      "description": "",
+      "name": "Common Sign Language",
+      "type": "Languages"
+    },
+    "Deep Speech": {
+      "description": "",
+      "name": "Deep Speech",
+      "type": "Languages"
+    },
+    "Draconic": {
+      "description": "",
+      "name": "Draconic",
+      "type": "Languages"
+    },
+    "Druidic": {
+      "description": "",
+      "name": "Druidic",
+      "type": "Languages"
+    },
+    "Dwarvish": {
+      "description": "",
+      "name": "Dwarvish",
+      "type": "Languages"
+    },
+    "Elvish": {
+      "description": "",
+      "name": "Elvish",
+      "type": "Languages"
+    },
+    "Giant": {
+      "description": "",
+      "name": "Giant",
+      "type": "Languages"
+    },
+    "Gnomish": {
+      "description": "",
+      "name": "Gnomish",
+      "type": "Languages"
+    },
+    "Goblin": {
+      "description": "",
+      "name": "Goblin",
+      "type": "Languages"
+    },
+    "Halfling": {
+      "description": "",
+      "name": "Halfling",
+      "type": "Languages"
+    },
+    "Infernal": {
+      "description": "",
+      "name": "Infernal",
+      "type": "Languages"
+    },
+    "Orc": {
+      "description": "",
+      "name": "Orc",
+      "type": "Languages"
+    },
+    "Primordial": {
+      "description": "",
+      "name": "Primordial",
+      "type": "Languages"
+    },
+    "Sylvan": {
+      "description": "",
+      "name": "Sylvan",
+      "type": "Languages"
+    },
+    "Thieves’ Cant": {
+      "description": "",
+      "name": "Thieves’ Cant",
+      "type": "Languages"
+    },
+    "Undercommon": {
+      "description": "",
+      "name": "Undercommon",
+      "type": "Languages"
+    },
+    "Alchemist’s supplies": {
+      "description": "",
+      "name": "Alchemist’s supplies",
+      "type": "Tools"
+    },
+    "Bagpipes": {
+      "description": "",
+      "name": "Bagpipes",
+      "type": "Tools"
+    },
+    "Brewer’s supplies": {
+      "description": "",
+      "name": "Brewer’s supplies",
+      "type": "Tools"
+    },
+    "Calligrapher’s supplies": {
+      "description": "",
+      "name": "Calligrapher’s supplies",
+      "type": "Tools"
+    },
+    "Carpenter’s tools": {
+      "description": "",
+      "name": "Carpenter’s tools",
+      "type": "Tools"
+    },
+    "Cartographer’s tools": {
+      "description": "",
+      "name": "Cartographer’s tools",
+      "type": "Tools"
+    },
+    "Cobbler’s tools": {
+      "description": "",
+      "name": "Cobbler’s tools",
+      "type": "Tools"
+    },
+    "Cook’s utensils": {
+      "description": "",
+      "name": "Cook’s utensils",
+      "type": "Tools"
+    },
+    "Dice": {
+      "description": "",
+      "name": "Dice",
+      "type": "Tools"
+    },
+    "Disguise kit": {
+      "description": "",
+      "name": "Disguise kit",
+      "type": "Tools"
+    },
+    "Dragonchess": {
+      "description": "",
+      "name": "Dragonchess",
+      "type": "Tools"
+    },
+    "Drum": {
+      "description": "",
+      "name": "Drum",
+      "type": "Tools"
+    },
+    "Dulcimer": {
+      "description": "",
+      "name": "Dulcimer",
+      "type": "Tools"
+    },
+    "Flute": {
+      "description": "",
+      "name": "Flute",
+      "type": "Tools"
+    },
+    "Forgery kit": {
+      "description": "",
+      "name": "Forgery kit",
+      "type": "Tools"
+    },
+    "Glassblower’s tools": {
+      "description": "",
+      "name": "Glassblower’s tools",
+      "type": "Tools"
+    },
+    "Herbalism kit": {
+      "description": "",
+      "name": "Herbalism kit",
+      "type": "Tools"
+    },
+    "Horn": {
+      "description": "",
+      "name": "Horn",
+      "type": "Tools"
+    },
+    "Jeweler’s tools": {
+      "description": "",
+      "name": "Jeweler’s tools",
+      "type": "Tools"
+    },
+    "Leatherworker’s tools": {
+      "description": "",
+      "name": "Leatherworker’s tools",
+      "type": "Tools"
+    },
+    "Lute": {
+      "description": "",
+      "name": "Lute",
+      "type": "Tools"
+    },
+    "Lyre": {
+      "description": "",
+      "name": "Lyre",
+      "type": "Tools"
+    },
+    "Mason’s tools": {
+      "description": "",
+      "name": "Mason’s tools",
+      "type": "Tools"
+    },
+    "Navigator’s tools": {
+      "description": "",
+      "name": "Navigator’s tools",
+      "type": "Tools"
+    },
+    "Painter’s supplies": {
+      "description": "",
+      "name": "Painter’s supplies",
+      "type": "Tools"
+    },
+    "Pan flute": {
+      "description": "",
+      "name": "Pan flute",
+      "type": "Tools"
+    },
+    "Playing cards": {
+      "description": "",
+      "name": "Playing cards",
+      "type": "Tools"
+    },
+    "Poisoner’s kit": {
+      "description": "",
+      "name": "Poisoner’s kit",
+      "type": "Tools"
+    },
+    "Potter’s tools": {
+      "description": "",
+      "name": "Potter’s tools",
+      "type": "Tools"
+    },
+    "Shawm": {
+      "description": "",
+      "name": "Shawm",
+      "type": "Tools"
+    },
+    "Smith’s tools": {
+      "description": "",
+      "name": "Smith’s tools",
+      "type": "Tools"
+    },
+    "Thieves’ tools": {
+      "description": "",
+      "name": "Thieves’ tools",
+      "type": "Tools"
+    },
+    "Three-dragon ante": {
+      "description": "",
+      "name": "Three-dragon ante",
+      "type": "Tools"
+    },
+    "Tinker’s tools": {
+      "description": "",
+      "name": "Tinker’s tools",
+      "type": "Tools"
+    },
+    "Viol": {
+      "description": "",
+      "name": "Viol",
+      "type": "Tools"
+    },
+    "Weaver’s tools": {
+      "description": "",
+      "name": "Weaver’s tools",
+      "type": "Tools"
+    },
+    "Woodcarver’s tools": {
+      "description": "",
+      "name": "Woodcarver’s tools",
+      "type": "Tools"
+    },
+    "Battleaxe": {
+      "description": "",
+      "name": "Battleaxe",
+      "type": "Weapon"
+    },
+    "Blowgun": {
+      "description": "",
+      "name": "Blowgun",
+      "type": "Weapon"
+    },
+    "Club": {
+      "description": "",
+      "name": "Club",
+      "type": "Weapon"
+    },
+    "Dagger": {
+      "description": "",
+      "name": "Dagger",
+      "type": "Weapon"
+    },
+    "Dart": {
+      "description": "",
+      "name": "Dart",
+      "type": "Weapon"
+    },
+    "Flail": {
+      "description": "",
+      "name": "Flail",
+      "type": "Weapon"
+    },
+    "Glaive": {
+      "description": "",
+      "name": "Glaive",
+      "type": "Weapon"
+    },
+    "Greataxe": {
+      "description": "",
+      "name": "Greataxe",
+      "type": "Weapon"
+    },
+    "Greatclub": {
+      "description": "",
+      "name": "Greatclub",
+      "type": "Weapon"
+    },
+    "Greatsword": {
+      "description": "",
+      "name": "Greatsword",
+      "type": "Weapon"
+    },
+    "Halberd": {
+      "description": "",
+      "name": "Halberd",
+      "type": "Weapon"
+    },
+    "Hand crossbow": {
+      "description": "",
+      "name": "Hand crossbow",
+      "type": "Weapon"
+    },
+    "Handaxe": {
+      "description": "",
+      "name": "Handaxe",
+      "type": "Weapon"
+    },
+    "Heavy crossbow": {
+      "description": "",
+      "name": "Heavy crossbow",
+      "type": "Weapon"
+    },
+    "Javelin": {
+      "description": "",
+      "name": "Javelin",
+      "type": "Weapon"
+    },
+    "Lance": {
+      "description": "",
+      "name": "Lance",
+      "type": "Weapon"
+    },
+    "Light crossbow": {
+      "description": "",
+      "name": "Light crossbow",
+      "type": "Weapon"
+    },
+    "Light hammer": {
+      "description": "",
+      "name": "Light hammer",
+      "type": "Weapon"
+    },
+    "Longbow": {
+      "description": "",
+      "name": "Longbow",
+      "type": "Weapon"
+    },
+    "Longsword": {
+      "description": "",
+      "name": "Longsword",
+      "type": "Weapon"
+    },
+    "Mace": {
+      "description": "",
+      "name": "Mace",
+      "type": "Weapon"
+    },
+    "Martial Melee Weapons": {
+      "description": "",
+      "name": "Martial Melee Weapons",
+      "type": "Weapon"
+    },
+    "Martial Ranged Weapons": {
+      "description": "",
+      "name": "Martial Ranged Weapons",
+      "type": "Weapon"
+    },
+    "Maul": {
+      "description": "",
+      "name": "Maul",
+      "type": "Weapon"
+    },
+    "Morningstar": {
+      "description": "",
+      "name": "Morningstar",
+      "type": "Weapon"
+    },
+    "Musket": {
+      "description": "",
+      "name": "Musket",
+      "type": "Weapon"
+    },
+    "Pike": {
+      "description": "",
+      "name": "Pike",
+      "type": "Weapon"
+    },
+    "Pistol": {
+      "description": "",
+      "name": "Pistol",
+      "type": "Weapon"
+    },
+    "Quarterstaff": {
+      "description": "",
+      "name": "Quarterstaff",
+      "type": "Weapon"
+    },
+    "Rapier": {
+      "description": "",
+      "name": "Rapier",
+      "type": "Weapon"
+    },
+    "Scimitar": {
+      "description": "",
+      "name": "Scimitar",
+      "type": "Weapon"
+    },
+    "Shortbow": {
+      "description": "",
+      "name": "Shortbow",
+      "type": "Weapon"
+    },
+    "Shortsword": {
+      "description": "",
+      "name": "Shortsword",
+      "type": "Weapon"
+    },
+    "Sickle": {
+      "description": "",
+      "name": "Sickle",
+      "type": "Weapon"
+    },
+    "Simple Melee Weapons": {
+      "description": "",
+      "name": "Simple Melee Weapons",
+      "type": "Weapon"
+    },
+    "Simple Ranged Weapons": {
+      "description": "",
+      "name": "Simple Ranged Weapons",
+      "type": "Weapon"
+    },
+    "Sling": {
+      "description": "",
+      "name": "Sling",
+      "type": "Weapon"
+    },
+    "Spear": {
+      "description": "",
+      "name": "Spear",
+      "type": "Weapon"
+    },
+    "Trident": {
+      "description": "",
+      "name": "Trident",
+      "type": "Weapon"
+    },
+    "War pick": {
+      "description": "",
+      "name": "War pick",
+      "type": "Weapon"
+    },
+    "Warhammer": {
+      "description": "",
+      "name": "Warhammer",
+      "type": "Weapon"
+    },
+    "Whip": {
+      "description": "",
+      "name": "Whip",
+      "type": "Weapon"
+    }
+  }
+}

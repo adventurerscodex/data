@@ -1,0 +1,25 @@
+{
+  "language_count": 19,
+  "order": "standard-table order, then rare-table order",
+  "log": [
+    "standard: 'Common' (row '— Common')",
+    "standard: 'Common Sign Language' (row '1 Common Sign Language')",
+    "standard: 'Draconic' (row '2 Draconic')",
+    "standard: 'Dwarvish' (row '3–4 Dwarvish')",
+    "standard: 'Elvish' (row '5–6 Elvish')",
+    "standard: 'Giant' (row '7 Giant')",
+    "standard: 'Gnomish' (row '8 Gnomish')",
+    "standard: 'Goblin' (row '9 Goblin')",
+    "standard: 'Halfling' (row '10 –11 Halfling')",
+    "standard: 'Orc' (row '12 Orc')",
+    "rare: 'Abyssal' (cell 'Abyssal')",
+    "rare: 'Primordial' (cell 'Primordial*')",
+    "rare: 'Celestial' (cell 'Celestial')",
+    "rare: 'Sylvan' (cell 'Sylvan')",
+    "rare: 'Deep Speech' (cell 'Deep Speech')",
+    "rare: 'Thieves’ Cant' (cell 'Thieves’ Cant')",
+    "rare: 'Druidic' (cell 'Druidic')",
+    "rare: 'Undercommon' (cell 'Undercommon')",
+    "rare: 'Infernal' (cell 'Infernal')"
+  ]
+}
