@@ -1,0 +1,786 @@
+{
+  "monster_count": 330,
+  "cleaning_log": {
+    "Aboleth": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Animated Rug of Smothering": [
+      "rejoined 3 soft-hyphen line wrap(s)"
+    ],
+    "Ankheg": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Assassin": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Awakened Shrub": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Azer Sentinel": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Balor": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Bandit Captain": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "removed 1 running header/page marker(s)"
+    ],
+    "Bearded Devil": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Behir": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 2 soft-hyphen line wrap(s)",
+      "rejoined 2 soft-hyphen line wrap(s)"
+    ],
+    "Black Dragon Wyrmling": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "removed 1 running header/page marker(s)"
+    ],
+    "Young Black Dragon": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Adult Black Dragon": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Ancient Black Dragon": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Black Pudding": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Blue Dragon Wyrmling": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Young Blue Dragon": [
+      "rejoined 2 soft-hyphen line wrap(s)"
+    ],
+    "Adult Blue Dragon": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Ancient Blue Dragon": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Brass Dragon Wyrmling": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Young Brass Dragon": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Adult Brass Dragon": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Ancient Brass Dragon": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Bronze Dragon Wyrmling": [
+      "rejoined 2 soft-hyphen line wrap(s)"
+    ],
+    "Young Bronze Dragon": [
+      "rejoined 2 soft-hyphen line wrap(s)"
+    ],
+    "Adult Bronze Dragon": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 2 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Ancient Bronze Dragon": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Bugbear Stalker": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Bugbear Warrior": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Bulette": [
+      "rejoined 2 soft-hyphen line wrap(s)"
+    ],
+    "Centaur Trooper": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Chain Devil": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "removed 1 running header/page marker(s)"
+    ],
+    "Cloaker": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Cloud Giant": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Copper Dragon Wyrmling": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Young Copper Dragon": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Adult Copper Dragon": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Ancient Copper Dragon": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Couatl": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Cultist Fanatic": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Darkmantle": [
+      "rejoined 3 soft-hyphen line wrap(s)",
+      "removed 1 running header/page marker(s)"
+    ],
+    "Death Dog": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Deva": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Djinni": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 3 soft-hyphen line wrap(s)"
+    ],
+    "Doppelganger": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Dretch": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Drider": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Druid": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Dryad": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Earth Elemental": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Efreeti": [
+      "rejoined 2 soft-hyphen line wrap(s)"
+    ],
+    "Erinyes": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Ettercap": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Ettin": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Fire Elemental": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Flesh Golem": [
+      "rejoined 2 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Frost Giant": [
+      "removed 1 running header/page marker(s)"
+    ],
+    "Gelatinous Cube": [
+      "rejoined 2 soft-hyphen line wrap(s)",
+      "rejoined 2 soft-hyphen line wrap(s)",
+      "removed 1 running header/page marker(s)"
+    ],
+    "Ghast": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Ghost": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 5 soft-hyphen line wrap(s)"
+    ],
+    "Gibbering Mouther": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Glabrezu": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Gladiator": [
+      "rejoined 2 soft-hyphen line wrap(s)"
+    ],
+    "Goblin Boss": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Gold Dragon Wyrmling": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Young Gold Dragon": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Adult Gold Dragon": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Ancient Gold Dragon": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Gray Ooze": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Adult Green Dragon": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Ancient Green Dragon": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "dropped trailing page number '295'"
+    ],
+    "Green Hag": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Grimlock": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Guardian Naga": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Half-Dragon": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Hell Hound": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Hezrou": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Hobgoblin Warrior": [
+      "rejoined 2 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Hobgoblin Captain": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Homunculus": [
+      "rejoined 2 soft-hyphen line wrap(s)"
+    ],
+    "Horned Devil": [
+      "rejoined 2 soft-hyphen line wrap(s)",
+      "rejoined 2 soft-hyphen line wrap(s)"
+    ],
+    "Ice Devil": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Imp": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "removed 1 running header/page marker(s)"
+    ],
+    "Invisible Stalker": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Iron Golem": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Kobold Warrior": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Kraken": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 3 soft-hyphen line wrap(s)"
+    ],
+    "Lamia": [
+      "dropped trailing page number '304'"
+    ],
+    "Lemure": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Lich": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Archmage": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Magmin": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Marilith": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Medusa": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Dust Mephit": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Ice Mephit": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Magma Mephit": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Steam Mephit": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Merrow": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Mimic": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Minotaur of Baphomet": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Mummy": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Mummy Lord": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 2 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Nalfeshnee": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 3 soft-hyphen line wrap(s)",
+      "rejoined 2 soft-hyphen line wrap(s)"
+    ],
+    "Night Hag": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 2 soft-hyphen line wrap(s)",
+      "rejoined 2 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Nightmare": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Ochre Jelly": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Oni": [
+      "rejoined 2 soft-hyphen line wrap(s)"
+    ],
+    "Otyugh": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Phase Spider": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "removed 1 running header/page marker(s)"
+    ],
+    "Pirate": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Pit Fiend": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "removed 1 running header/page marker(s)"
+    ],
+    "Planetar": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 2 soft-hyphen line wrap(s)"
+    ],
+    "Pseudodragon": [
+      "rejoined 2 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Purple Worm": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 3 soft-hyphen line wrap(s)",
+      "removed 1 running header/page marker(s)"
+    ],
+    "Quasit": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Rakshasa": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 2 soft-hyphen line wrap(s)"
+    ],
+    "Adult Red Dragon": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Ancient Red Dragon": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 2 soft-hyphen line wrap(s)"
+    ],
+    "Remorhaz": [
+      "rejoined 2 soft-hyphen line wrap(s)"
+    ],
+    "Roc": [
+      "rejoined 2 soft-hyphen line wrap(s)"
+    ],
+    "Rust Monster": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Sahuagin Warrior": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Salamander": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Scout": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Sea Hag": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Shadow": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Shambling Mound": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Shield Guardian": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Silver Dragon Wyrmling": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Young Silver Dragon": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Adult Silver Dragon": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "dropped trailing page number '325'",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 2 soft-hyphen line wrap(s)"
+    ],
+    "Ancient Silver Dragon": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 2 soft-hyphen line wrap(s)"
+    ],
+    "Solar": [
+      "rejoined 2 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Sphinx of Wonder": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Sphinx of Lore": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Sphinx of Valor": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Spirit Naga": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Sprite": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Spy": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Stirge": [
+      "removed 1 running header/page marker(s)"
+    ],
+    "Stone Giant": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Storm Giant": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Succubus": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 2 soft-hyphen line wrap(s)"
+    ],
+    "Tarrasque": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 2 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Tough Boss": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Treant": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Troll": [
+      "rejoined 2 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Troll Limb": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Unicorn": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Vampire Familiar": [
+      "rejoined 3 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Vampire Spawn": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "removed 1 running header/page marker(s)"
+    ],
+    "Vampire": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 3 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 2 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Vrock": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Warrior Infantry": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Water Elemental": [
+      "rejoined 2 soft-hyphen line wrap(s)"
+    ],
+    "Werebear": [
+      "rejoined 2 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Wereboar": [
+      "rejoined 2 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Wererat": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Weretiger": [
+      "rejoined 2 soft-hyphen line wrap(s)"
+    ],
+    "Werewolf": [
+      "rejoined 2 soft-hyphen line wrap(s)"
+    ],
+    "White Dragon Wyrmling": [
+      "removed 1 running header/page marker(s)"
+    ],
+    "Adult White Dragon": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Ancient White Dragon": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Wight": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Will-o’-Wisp": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "removed 1 running header/page marker(s)"
+    ],
+    "Winter Wolf": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Archelon": [
+      "removed 1 running header/page marker(s)"
+    ],
+    "Boar": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Brown Bear": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Cat": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Crab": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Dire Wolf": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Draft Horse": [
+      "removed 1 running header/page marker(s)"
+    ],
+    "Elephant": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Flying Snake": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Frog": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Giant Boar": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Giant Centipede": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "removed 1 running header/page marker(s)"
+    ],
+    "Giant Constrictor Snake": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Giant Frog": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Giant Octopus": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 2 soft-hyphen line wrap(s)",
+      "rejoined 2 soft-hyphen line wrap(s)"
+    ],
+    "Giant Owl": [
+      "dropped trailing page number '353'"
+    ],
+    "Giant Seahorse": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Giant Spider": [
+      "removed 1 running header/page marker(s)"
+    ],
+    "Giant Toad": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 2 soft-hyphen line wrap(s)"
+    ],
+    "Giant Vulture": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Giant Wasp": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "removed 1 running header/page marker(s)"
+    ],
+    "Goat": [
+      "rejoined 2 soft-hyphen line wrap(s)"
+    ],
+    "Hawk": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Hunter Shark": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Octopus": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "rejoined 2 soft-hyphen line wrap(s)",
+      "removed 1 running header/page marker(s)"
+    ],
+    "Owl": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Piranha": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Raven": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Rhinoceros": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Seahorse": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Swarm of Insects": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Swarm of Piranhas": [
+      "rejoined 1 soft-hyphen line wrap(s)"
+    ],
+    "Vulture": [
+      "rejoined 1 soft-hyphen line wrap(s)",
+      "removed 1 running header/page marker(s)"
+    ]
+  }
+}

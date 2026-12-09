@@ -61,27 +61,51 @@ def deep_diff(original, modified, path="$"):
         diffs = []
         for key, value in original.items():
             if key not in modified:
-                diffs.append({"kind": "removed", "path": "{}.{}".format(path, key),
-                              "base": value, "other": None})
+                diffs.append(
+                    {
+                        "kind": "removed",
+                        "path": "{}.{}".format(path, key),
+                        "base": value,
+                        "other": None,
+                    }
+                )
             else:
                 diffs.extend(deep_diff(value, modified[key], "{}.{}".format(path, key)))
         for key, value in modified.items():
             if key not in original:
-                diffs.append({"kind": "added", "path": "{}.{}".format(path, key),
-                              "base": None, "other": value})
+                diffs.append(
+                    {
+                        "kind": "added",
+                        "path": "{}.{}".format(path, key),
+                        "base": None,
+                        "other": value,
+                    }
+                )
         return diffs
 
     if kind_a == "list":
         diffs = []
         for i, item in enumerate(original):
             if i >= len(modified):
-                diffs.append({"kind": "removed", "path": "{}[{}]".format(path, i),
-                              "base": item, "other": None})
+                diffs.append(
+                    {
+                        "kind": "removed",
+                        "path": "{}[{}]".format(path, i),
+                        "base": item,
+                        "other": None,
+                    }
+                )
             else:
                 diffs.extend(deep_diff(item, modified[i], "{}[{}]".format(path, i)))
         for i in range(len(original), len(modified)):
-            diffs.append({"kind": "added", "path": "{}[{}]".format(path, i),
-                          "base": None, "other": modified[i]})
+            diffs.append(
+                {
+                    "kind": "added",
+                    "path": "{}[{}]".format(path, i),
+                    "base": None,
+                    "other": modified[i],
+                }
+            )
         return diffs
 
     # Scalars: string, number, boolean. Numbers compare numerically.
@@ -114,16 +138,33 @@ def format_diffs(diffs):
     for diff in diffs:
         kind = diff["kind"]
         if kind == "type":
-            lines.append("  [type]    {}: {} ({}) -> {} ({})".format(
-                diff["path"], _fmt(diff["base"]), _kind(diff["base"]),
-                _fmt(diff["other"]), _kind(diff["other"])))
+            lines.append(
+                "  [type]    {}: {} ({}) -> {} ({})".format(
+                    diff["path"],
+                    _fmt(diff["base"]),
+                    _kind(diff["base"]),
+                    _fmt(diff["other"]),
+                    _kind(diff["other"]),
+                )
+            )
         elif kind == "value":
-            lines.append("  [value]   {}: {} -> {}".format(
-                diff["path"], _fmt(diff["base"]), _fmt(diff["other"])))
+            lines.append(
+                "  [value]   {}: {} -> {}".format(
+                    diff["path"], _fmt(diff["base"]), _fmt(diff["other"])
+                )
+            )
         elif kind == "added":
-            lines.append("  [added]   {}: (absent) -> {}".format(diff["path"], _fmt(diff["other"])))
+            lines.append(
+                "  [added]   {}: (absent) -> {}".format(
+                    diff["path"], _fmt(diff["other"])
+                )
+            )
         else:  # removed
-            lines.append("  [removed] {}: {} -> (absent)".format(diff["path"], _fmt(diff["base"])))
+            lines.append(
+                "  [removed] {}: {} -> (absent)".format(
+                    diff["path"], _fmt(diff["base"])
+                )
+            )
     return lines
 
 
@@ -133,11 +174,16 @@ def main(argv):
         return 2
     diffs = diff_files(argv[1], argv[2])
     if diffs:
-        print("{} difference(s) between {} (original) and {} (modified):".format(
-            len(diffs), argv[1], argv[2]))
+        print(
+            "{} difference(s) between {} (original) and {} (modified):".format(
+                len(diffs), argv[1], argv[2]
+            )
+        )
         print("\n".join(format_diffs(diffs)))
         return 1
-    print("NO DIFFERENCES: {} and {} contain identical values.".format(argv[1], argv[2]))
+    print(
+        "NO DIFFERENCES: {} and {} contain identical values.".format(argv[1], argv[2])
+    )
     return 0
 
 

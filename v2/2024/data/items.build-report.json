@@ -1,0 +1,33 @@
+{
+  "item_count": 87,
+  "source_structures": {
+    "gear_table": "lines 8614..8696 (71 items + 7 packs -> backpacks.json + 4 Varies parents)",
+    "ammunition_table": "lines 8700..8704 (5 items: Arrows (20), Bolts (20), Bullets firearm (10), Bullets sling (20), Needles (50))",
+    "sub_tables": "Arcane Focuses 8716..8720 (5), Druidic Focuses 8835..8837 (3), Holy Symbols 8875..8877 (3): parenthetical usage notes '(worn or held)'/... are not part of the 2024 table names",
+    "glossary": "lines 8586..9132 (80 entries: 4 parent intros + 7 packs + 69 gear)"
+  },
+  "varies_expansions": "Ammunition/Arcane Focus/Druidic Focus/Holy Symbol are 'Varies' parents in the 2024 table; the 2010s file EXPANDED them into concrete items, so this build emits the sub-table rows as their own keys and each carries its PARENT's glossary paragraph (the 2024 wording), not any per-form text.",
+  "roster_delta_vs_2010s": "141 (2010s) -> 87 (2024). 2024 renamed items by dropping unit parentheticals (30 pairs; e.g. 'Acid (vial)'->'Acid', 'Flask or tankard'->'Flask'; 'Rope hempen (50 feet)'+ 'Rope silk (50 feet)' -> one 'Rope', 30 sources -> 29 targets); 35 moved to the 2024 Tools category (artisan kits, instruments, dice/cards, etc. -- replaced by tools.json); 23 dropped (Abacus, Alms box, Spellbook, Whetstone, ...); 5 added (Bullets firearm (10), Map, Net, Spell scroll (cantrip), Spell scroll (level 1)). 53 names shared verbatim.",
+  "spell_scrolls_gap": "Spell Scroll (Cantrip)/(Level 1) exist only as table rows with no glossary paragraph in the 2024 source -> description \"\" (source gap, not invented).",
+  "prose_cleaning": "38/40 end-of-line glossary hyphens are soft mid-word wraps (drop+fuse); 2 are real numeric-compound hyphens ('10-foot-'/Lamp '15-') repaired via PROSE_REPAIR {\"10-footsquare\":\"10-foot-square\",\"15foot\":\"15-foot\"} (only hits in the range, scanned). fused running headers and bare page-number lines dropped.",
+  "log": [
+    "Spell Scroll (Cantrip): 2024-new, no glossary paragraph -> description \"\" (source gap, NOT fabricated)",
+    "Spell Scroll (Level 1): 2024-new, no glossary paragraph -> description \"\" (source gap, NOT fabricated)",
+    "Arrows (20): Ammunition-table row (shared parent text)",
+    "Bolts (20): Ammunition-table row (shared parent text)",
+    "Bullets firearm (10): Ammunition-table row (shared parent text)",
+    "Bullets sling (20): Ammunition-table row (shared parent text)",
+    "Needles (50): Ammunition-table row (shared parent text)",
+    "Arcane focus crystal: Arcane Focus sub-table row (shared parent text)",
+    "Arcane focus orb: Arcane Focus sub-table row (shared parent text)",
+    "Arcane focus rod: Arcane Focus sub-table row (shared parent text)",
+    "Arcane focus staff: Arcane Focus sub-table row (shared parent text)",
+    "Arcane focus wand: Arcane Focus sub-table row (shared parent text)",
+    "Druidic focus sprig of mistletoe: Druidic Focus sub-table row (shared parent text)",
+    "Druidic focus wooden staff: Druidic Focus sub-table row (shared parent text)",
+    "Druidic focus yew wand: Druidic Focus sub-table row (shared parent text)",
+    "Holy symbol amulet: Holy Symbol sub-table row (shared parent text)",
+    "Holy symbol emblem: Holy Symbol sub-table row (shared parent text)",
+    "Holy symbol reliquary: Holy Symbol sub-table row (shared parent text)"
+  ]
+}

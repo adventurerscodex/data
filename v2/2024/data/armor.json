@@ -1,0 +1,155 @@
+{
+  "license": {
+    "license": [
+      "The System Reference Document 5.2.1 (“SRD 5.2.1”) is provided to you free of charge by Wizards of the Coast LLC (“Wizards”) under the terms of the Creative Commons Attribution 4.0 International License (“CC-BY-4.0”). You are free to use the content in this document in any manner permitted under CC-BY-4.0, provided that you include the following attribution statement in any of your work:",
+      "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+      "Please do not include any other attribution to Wizards or its parent or affiliates other than that provided above. You may, however, include a statement on your work indicating that it is “compatible with fifth edition” or “5E compatible.”",
+      "Section 5 of CC-BY-4.0 includes a Disclaimer of Warranties and Limitation of Liability that limits our liability to you."
+    ]
+  },
+  "values": {
+    "Breastplate": {
+      "armorClass": 14,
+      "currencyDenomination": "GP",
+      "description": "AC: 14 + Dex modifier (max 2).",
+      "name": "Breastplate",
+      "price": 400.0,
+      "stealth": "Normal",
+      "strMin": "",
+      "type": "Medium",
+      "weight": 20.0
+    },
+    "Chain mail": {
+      "armorClass": 16,
+      "currencyDenomination": "GP",
+      "description": "AC: 16.",
+      "name": "Chain mail",
+      "price": 75.0,
+      "stealth": "Disadvantage",
+      "strMin": "Str 13",
+      "type": "Heavy",
+      "weight": 55.0
+    },
+    "Chain shirt": {
+      "armorClass": 13,
+      "currencyDenomination": "GP",
+      "description": "AC: 13 + Dex modifier (max 2).",
+      "name": "Chain shirt",
+      "price": 50.0,
+      "stealth": "Normal",
+      "strMin": "",
+      "type": "Medium",
+      "weight": 20.0
+    },
+    "Half plate": {
+      "armorClass": 15,
+      "currencyDenomination": "GP",
+      "description": "AC: 15 + Dex modifier (max 2).",
+      "name": "Half plate",
+      "price": 750.0,
+      "stealth": "Disadvantage",
+      "strMin": "",
+      "type": "Medium",
+      "weight": 40.0
+    },
+    "Hide": {
+      "armorClass": 12,
+      "currencyDenomination": "GP",
+      "description": "AC: 12 + Dex modifier (max 2).",
+      "name": "Hide",
+      "price": 10.0,
+      "stealth": "Normal",
+      "strMin": "",
+      "type": "Medium",
+      "weight": 12.0
+    },
+    "Leather": {
+      "armorClass": 11,
+      "currencyDenomination": "GP",
+      "description": "AC: 11 + Dex modifier.",
+      "name": "Leather",
+      "price": 10.0,
+      "stealth": "Normal",
+      "strMin": "",
+      "type": "Light",
+      "weight": 10.0
+    },
+    "Padded": {
+      "armorClass": 11,
+      "currencyDenomination": "GP",
+      "description": "AC: 11 + Dex modifier.",
+      "name": "Padded",
+      "price": 5.0,
+      "stealth": "Disadvantage",
+      "strMin": "",
+      "type": "Light",
+      "weight": 8.0
+    },
+    "Plate": {
+      "armorClass": 18,
+      "currencyDenomination": "GP",
+      "description": "AC: 18.",
+      "name": "Plate",
+      "price": 1500.0,
+      "stealth": "Disadvantage",
+      "strMin": "Str 15",
+      "type": "Heavy",
+      "weight": 65.0
+    },
+    "Ring mail": {
+      "armorClass": 14,
+      "currencyDenomination": "GP",
+      "description": "AC: 14.",
+      "name": "Ring mail",
+      "price": 30.0,
+      "stealth": "Disadvantage",
+      "strMin": "",
+      "type": "Heavy",
+      "weight": 40.0
+    },
+    "Scale mail": {
+      "armorClass": 14,
+      "currencyDenomination": "GP",
+      "description": "AC: 14 + Dex modifier (max 2).",
+      "name": "Scale mail",
+      "price": 50.0,
+      "stealth": "Disadvantage",
+      "strMin": "",
+      "type": "Medium",
+      "weight": 45.0
+    },
+    "Shield": {
+      "armorClass": 2,
+      "currencyDenomination": "GP",
+      "description": "AC: 2.",
+      "name": "Shield",
+      "price": 10.0,
+      "stealth": "Normal",
+      "strMin": "",
+      "type": "Shield",
+      "weight": 6.0
+    },
+    "Splint": {
+      "armorClass": 17,
+      "currencyDenomination": "GP",
+      "description": "AC: 17.",
+      "name": "Splint",
+      "price": 200.0,
+      "stealth": "Disadvantage",
+      "strMin": "Str 15",
+      "type": "Heavy",
+      "weight": 60.0
+    },
+    "Studded leather": {
+      "armorClass": 12,
+      "currencyDenomination": "GP",
+      "description": "AC: 12 + Dex modifier.",
+      "name": "Studded leather",
+      "price": 45.0,
+      "stealth": "Normal",
+      "strMin": "",
+      "type": "Light",
+      "weight": 13.0
+    }
+  }
+}

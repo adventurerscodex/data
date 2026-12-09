@@ -43,6 +43,7 @@ SUFFIXES = (".json", ".min.json")
 # Shared checkers
 # --------------------------------------------------------------------------- #
 
+
 def _is_number(value):
     """JSON number: int or float, but never a bool (bool subclasses int)."""
     return isinstance(value, (int, float)) and not isinstance(value, bool)
@@ -74,46 +75,59 @@ class BaseSchemaTest(unittest.TestCase):
     def _check_licensed_envelope(self, data, ctx):
         self.assertIsInstance(data, dict, ctx + ": top level not an object")
         self.assertEqual(
-            sorted(data.keys()), ["license", "values"],
+            sorted(data.keys()),
+            ["license", "values"],
             ctx + ": top-level keys must be exactly {license, values}",
         )
         license_block = data["license"]
         self.assertIsInstance(license_block, dict, ctx + ".license not an object")
         self.assertEqual(
-            sorted(license_block.keys()), ["license"],
+            sorted(license_block.keys()),
+            ["license"],
             ctx + ".license keys must be exactly {license}",
         )
         license_text = license_block["license"]
         self.assertIsInstance(license_text, list, ctx + ".license.license not a list")
         for i, line in enumerate(license_text):
             self.assertIsInstance(
-                line, str, ctx + ".license.license[{}] not a string".format(i))
+                line, str, ctx + ".license.license[{}] not a string".format(i)
+            )
         return data["values"]
 
     def _check_unlicensed_envelope(self, data, ctx):
         self.assertIsInstance(data, dict, ctx + ": top level not an object")
         self.assertEqual(
-            sorted(data.keys()), ["values"],
+            sorted(data.keys()),
+            ["values"],
             ctx + ": top-level keys must be exactly {values}",
         )
         return data["values"]
 
     def _envelope(self, data, ctx):
-        return (self._check_licensed_envelope(data, ctx)
-                if self.licensed
-                else self._check_unlicensed_envelope(data, ctx))
+        return (
+            self._check_licensed_envelope(data, ctx)
+            if self.licensed
+            else self._check_unlicensed_envelope(data, ctx)
+        )
 
     # -- primitive field assertions -------------------------------------- #
     def assert_str(self, value, ctx):
-        self.assertIsInstance(value, str, ctx + " is not a string (got {})".format(type(value).__name__))
+        self.assertIsInstance(
+            value, str, ctx + " is not a string (got {})".format(type(value).__name__)
+        )
 
     def assert_bool(self, value, ctx):
-        self.assertIs(type(value), bool, ctx + " is not a boolean (got {})".format(type(value).__name__))
+        self.assertIs(
+            type(value),
+            bool,
+            ctx + " is not a boolean (got {})".format(type(value).__name__),
+        )
 
     def assert_int(self, value, ctx):
         self.assertTrue(
             _is_int(value),
-            ctx + " is not an integer (got {})".format(type(value).__name__))
+            ctx + " is not an integer (got {})".format(type(value).__name__),
+        )
 
     def assert_nonneg_int(self, value, ctx):
         self.assert_int(value, ctx)
@@ -122,7 +136,8 @@ class BaseSchemaTest(unittest.TestCase):
     def assert_number(self, value, ctx):
         self.assertTrue(
             _is_number(value),
-            ctx + " is not a number (got {})".format(type(value).__name__))
+            ctx + " is not a number (got {})".format(type(value).__name__),
+        )
 
     def assert_nonneg_number(self, value, ctx):
         self.assert_number(value, ctx)
@@ -131,8 +146,7 @@ class BaseSchemaTest(unittest.TestCase):
     def assert_str_list(self, value, ctx):
         self.assertIsInstance(value, list, ctx + " is not a list")
         for i, item in enumerate(value):
-            self.assertIsInstance(
-                item, str, ctx + "[{}] is not a string".format(i))
+            self.assertIsInstance(item, str, ctx + "[{}] is not a string".format(i))
 
     def assert_ability_scores(self, value, ctx):
         self.assertIsInstance(value, list, ctx + " is not a list")
@@ -140,8 +154,10 @@ class BaseSchemaTest(unittest.TestCase):
             item = ctx + "[{}]".format(i)
             self.assertIsInstance(score, dict, item + " is not an object")
             self.assertEqual(
-                sorted(score.keys()), ["name", "value"],
-                item + " keys must be exactly {name, value}")
+                sorted(score.keys()),
+                ["name", "value"],
+                item + " keys must be exactly {name, value}",
+            )
             self.assert_str(score["name"], item + ".name")
             self.assert_nonneg_int(score["value"], item + ".value")
 
@@ -163,21 +179,25 @@ class BaseSchemaTest(unittest.TestCase):
         nor ``all(key in record for key in spec)`` (which would miss extras)."""
         self.assertIsInstance(record, dict, ctx + " is not an object")
         self.assertEqual(
-            sorted(record.keys()), sorted(spec.keys()),
-            ctx + " keys must be exactly the schema's keys; {} do not match {}"
-            .format(sorted(record.keys()), sorted(spec.keys())))
+            sorted(record.keys()),
+            sorted(spec.keys()),
+            ctx
+            + " keys must be exactly the schema's keys; {} do not match {}".format(
+                sorted(record.keys()), sorted(spec.keys())
+            ),
+        )
         for field, tag in spec.items():
             checker = self._TAGS[tag]
             checker(self, record[field], ctx + "." + field)
 
     _TAGS = {
-        "s":   assert_str,
-        "b":   assert_bool,
-        "i":   assert_int,
-        "ni":  assert_nonneg_int,
-        "n":   assert_number,
-        "nn":  assert_nonneg_number,
-        "is":  assert_str_list,
+        "s": assert_str,
+        "b": assert_bool,
+        "i": assert_int,
+        "ni": assert_nonneg_int,
+        "n": assert_number,
+        "nn": assert_nonneg_number,
+        "is": assert_str_list,
         "abs": assert_ability_scores,
         "lvl": assert_level_union,
     }
@@ -187,7 +207,9 @@ class BaseSchemaTest(unittest.TestCase):
         for suffix in SUFFIXES:
             with self.subTest(variant=suffix):
                 path = self.path(suffix)
-                self.assertTrue(path.is_file(), "expected file is missing: {}".format(path))
+                self.assertTrue(
+                    path.is_file(), "expected file is missing: {}".format(path)
+                )
                 data = self.load(suffix)
                 values = self._envelope(data, suffix)
                 self.check_values(values, suffix)
@@ -200,16 +222,20 @@ class BaseSchemaTest(unittest.TestCase):
 # Collection-shaped categories: values = { <subkey>: [str, ...] }
 # --------------------------------------------------------------------------- #
 
+
 class CollectionTest(BaseSchemaTest):
     """A category whose ``values`` is a single named list of strings. The
     subkey is fixed per category (structural, not content)."""
+
     subkey = None
 
     def check_values(self, values, ctx):
         self.assertIsInstance(values, dict, ctx + ": values not an object")
         self.assertEqual(
-            sorted(values.keys()), [self.subkey],
-            ctx + ": values keys must be exactly {{{}}}".format(self.subkey))
+            sorted(values.keys()),
+            [self.subkey],
+            ctx + ": values keys must be exactly {{{}}}".format(self.subkey),
+        )
         self.assert_str_list(values[self.subkey], ctx + "." + self.subkey)
 
 
@@ -241,9 +267,11 @@ class TestTools(CollectionTest):
 # Flat-record categories: values = { <name>: record, ... }
 # --------------------------------------------------------------------------- #
 
+
 class FlatRecordTest(BaseSchemaTest):
     """A category whose ``values`` is a dict of named records (keys are
     content and not asserted); every record must match ``SPEC`` exactly."""
+
     SPEC = {}
 
     def check_values(self, values, ctx):
@@ -377,21 +405,24 @@ class TestSpells(FlatRecordTest):
 # Special record shapes
 # --------------------------------------------------------------------------- #
 
+
 class TestBackpacks(BaseSchemaTest):
     """No ``license`` envelope. ``values`` maps each pack name (content, not
     asserted) to a list of items; each item is exactly ``{count:int, name:str}``."""
+
     category = "backpacks"
     licensed = False
 
     def check_values(self, values, ctx):
         self.assertIsInstance(values, dict, ctx + ": values not an object")
         for pack, items in values.items():
-            self.assertIsInstance(
-                items, list, ctx + ".[{}] is not a list".format(pack))
+            self.assertIsInstance(items, list, ctx + ".[{}] is not a list".format(pack))
             for i, item in enumerate(items):
                 self.check_record(
-                    item, {"count": "ni", "name": "s"},
-                    ctx + ".[{}][{}]".format(pack, i))
+                    item,
+                    {"count": "ni", "name": "s"},
+                    ctx + ".[{}][{}]".format(pack, i),
+                )
 
     def test_schema(self):
         self.run_category()
@@ -399,6 +430,7 @@ class TestBackpacks(BaseSchemaTest):
 
 class TestMagicItems(BaseSchemaTest):
     """Flat records plus a cross-field invariant: ``charges <= maxCharges``."""
+
     category = "magic_items"
     SPEC = {
         "charges": "ni",
@@ -416,9 +448,13 @@ class TestMagicItems(BaseSchemaTest):
         for name, record in values.items():
             self.check_record(record, self.SPEC, ctx + "[{}]".format(name))
             self.assertLessEqual(
-                record["charges"], record["maxCharges"],
-                ctx + "[{}]: charges ({}) exceeds maxCharges ({})".format(
-                    name, record["charges"], record["maxCharges"]))
+                record["charges"],
+                record["maxCharges"],
+                ctx
+                + "[{}]: charges ({}) exceeds maxCharges ({})".format(
+                    name, record["charges"], record["maxCharges"]
+                ),
+            )
 
     def test_schema(self):
         self.run_category()
@@ -426,6 +462,7 @@ class TestMagicItems(BaseSchemaTest):
 
 class TestMonsters(BaseSchemaTest):
     """Flat records with an ``abilityScores`` list of ``{name, value}``."""
+
     category = "monsters"
     SPEC = {
         "abilityScores": "abs",
@@ -463,6 +500,7 @@ class TestFeatures(BaseSchemaTest):
     """``values`` is a LIST of records (not a dict). Each record has a
     ``level`` that is either a non-negative integer or a string, and a
     ``parents`` list of strings."""
+
     category = "features"
     SPEC = {
         "characterClass": "s",

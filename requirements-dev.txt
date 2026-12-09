@@ -1,0 +1,5 @@
+# Development tooling. Install with:
+#   pip install -r requirements-dev.txt
+#
+# Used by the Makefile (`make format` / `make fmt-check`) and CI.
+black==26.12.0

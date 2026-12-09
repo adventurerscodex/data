@@ -1,0 +1,19 @@
+{
+  "armor_count": 13,
+  "description_decision": "2024 armor section is a data table with no per-armor prose (the 2010s flavor sentences do not occur anywhere in the 2024 flat text). Per the no-fabrication rule, description holds only the AC line derivable from the 2024 table; the 2010s flavor prose is NOT copied.",
+  "log": [
+    "Padded: source row 'Padded Armor 11 + Dex modifier — Disadvantage 8 lb. 5 GP' -> desc 'AC: 11 + Dex modifier.'",
+    "Leather: source row 'Leather Armor 11 + Dex modifier — — 10 lb. 10 GP' -> desc 'AC: 11 + Dex modifier.'",
+    "Studded leather: source row 'Studded Leather Armor 12 + Dex modifier — — 13 lb. 45 GP' -> desc 'AC: 12 + Dex modifier.'",
+    "Hide: source row 'Hide Armor 12 + Dex modifier (max 2) — — 12 lb. 10 GP' -> desc 'AC: 12 + Dex modifier (max 2).'",
+    "Chain shirt: source row 'Chain Shirt 13 + Dex modifier (max 2) — — 20 lb. 50 GP' -> desc 'AC: 13 + Dex modifier (max 2).'",
+    "Scale mail: source row 'Scale Mail 14 + Dex modifier (max 2) — Disadvantage 45 lb. 50 GP' -> desc 'AC: 14 + Dex modifier (max 2).'",
+    "Breastplate: source row 'Breastplate 14 + Dex modifier (max 2) — — 20 lb. 400 GP' -> desc 'AC: 14 + Dex modifier (max 2).'",
+    "Half plate: source row 'Half Plate Armor 15 + Dex modifier (max 2) — Disadvantage 40 lb. 750 GP' -> desc 'AC: 15 + Dex modifier (max 2).'",
+    "Ring mail: source row 'Ring Mail 14 — Disadvantage 40 lb. 30 GP' -> desc 'AC: 14.'",
+    "Chain mail: source row 'Chain Mail 16 Str 13 Disadvantage 55 lb. 75 GP' -> desc 'AC: 16.'",
+    "Splint: source row 'Splint Armor 17 Str 15 Disadvantage 60 lb. 200 GP' -> desc 'AC: 17.'",
+    "Plate: source row 'Plate Armor 18 Str 15 Disadvantage 65 lb. 1,500 GP' -> desc 'AC: 18.'",
+    "Shield: source row 'Shield +2 — — 6 lb. 10 GP' -> desc 'AC: 2.'"
+  ]
+}

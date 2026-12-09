@@ -33,9 +33,22 @@ SRD = Path(__file__).resolve().parent.parent
 FIXTURES = Path(__file__).resolve().parent / "fixtures"
 
 CATEGORIES = [
-    "alignments", "armor", "backpacks", "conditions", "feats", "features",
-    "items", "languages", "magic_items", "monsters", "proficiencies",
-    "spells", "tools", "traits", "traps", "weapons",
+    "alignments",
+    "armor",
+    "backpacks",
+    "conditions",
+    "feats",
+    "features",
+    "items",
+    "languages",
+    "magic_items",
+    "monsters",
+    "proficiencies",
+    "spells",
+    "tools",
+    "traits",
+    "traps",
+    "weapons",
 ]
 
 
@@ -187,6 +200,7 @@ EXPECTED_DIFFS = {
 # 1. Green base cases for the diff tool itself
 # --------------------------------------------------------------------------- #
 
+
 class DiffToolTest(unittest.TestCase):
     """The diff tool must report zero differences for identical data, in
     every shape the real files come in."""
@@ -196,8 +210,10 @@ class DiffToolTest(unittest.TestCase):
             with self.subTest(category=cat):
                 path = SRD / (cat + ".json")
                 self.assertEqual(
-                    diff_values.diff_files(str(path), str(path)), [],
-                    "a file diffed against itself must have no differences")
+                    diff_values.diff_files(str(path), str(path)),
+                    [],
+                    "a file diffed against itself must have no differences",
+                )
 
     def test_json_against_min_json(self):
         """A category's .json and .min.json differ only in whitespace, so
@@ -207,26 +223,33 @@ class DiffToolTest(unittest.TestCase):
                 originals = SRD / (cat + ".json")
                 minimized = SRD / (cat + ".min.json")
                 self.assertEqual(
-                    diff_values.diff_files(str(originals), str(minimized)), [],
-                    "{}.json and {}.min.json must hold identical values".format(cat, cat))
+                    diff_values.diff_files(str(originals), str(minimized)),
+                    [],
+                    "{}.json and {}.min.json must hold identical values".format(
+                        cat, cat
+                    ),
+                )
 
     def test_numeric_equivalence_across_serializations(self):
         """4 and 4.0 are the same value; a fixture that only re-serializes
         ints/floats must not produce a diff."""
         self.assertEqual(
-            diff_values.deep_diff({"a": 4, "b": 4.0}, {"a": 4.0, "b": 4}), [])
+            diff_values.deep_diff({"a": 4, "b": 4.0}, {"a": 4.0, "b": 4}), []
+        )
 
     def test_scalar_value_change(self):
         diffs = diff_values.deep_diff({"name": "Able"}, {"name": "Unable"})
         self.assertEqual(
             [(d["kind"], d["path"], d["base"], d["other"]) for d in diffs],
-            [("value", "$.name", "Able", "Unable")])
+            [("value", "$.name", "Able", "Unable")],
+        )
 
     def test_type_change_is_one_diff_and_masks_children(self):
         diffs = diff_values.deep_diff({"a": {"x": 1}}, {"a": 5})
         self.assertEqual(
             [(d["kind"], d["path"], d["base"], d["other"]) for d in diffs],
-            [("type", "$.a", {"x": 1}, 5)])
+            [("type", "$.a", {"x": 1}, 5)],
+        )
 
     def test_bool_is_not_a_number(self):
         diffs = diff_values.deep_diff({"a": True}, {"a": 1})
@@ -235,28 +258,35 @@ class DiffToolTest(unittest.TestCase):
         self.assertEqual(diffs[0]["path"], "$.a")
 
     def test_added_and_removed_keys(self):
-        diffs = diff_values.deep_diff(
-            {"keep": 1, "gone": 2}, {"keep": 1, "new": 3})
+        diffs = diff_values.deep_diff({"keep": 1, "gone": 2}, {"keep": 1, "new": 3})
         kinds = sorted((d["kind"], d["path"]) for d in diffs)
-        self.assertEqual(kinds, [
-            ("added", "$.new"),
-            ("removed", "$.gone"),
-        ])
+        self.assertEqual(
+            kinds,
+            [
+                ("added", "$.new"),
+                ("removed", "$.gone"),
+            ],
+        )
 
     def test_nested_and_list_changes(self):
         diffs = diff_values.deep_diff(
             {"pack": [{"name": "Oil", "count": 2}]},
-            {"pack": [{"name": "OBS", "count": 2}, {"name": "New", "count": 1}]})
+            {"pack": [{"name": "OBS", "count": 2}, {"name": "New", "count": 1}]},
+        )
         found = {d["path"] for d in diffs}
-        self.assertEqual(found, {
-            "$.pack[0].name",
-            "$.pack[1]",          # added element (whole sub-object reported)
-        })
+        self.assertEqual(
+            found,
+            {
+                "$.pack[0].name",
+                "$.pack[1]",  # added element (whole sub-object reported)
+            },
+        )
 
 
 # --------------------------------------------------------------------------- #
 # 2. Fixture tests: report every difference to stdout, FAIL when one is found
 # --------------------------------------------------------------------------- #
+
 
 class FixtureDiffTest(unittest.TestCase):
     """Each test diffs ``<category>.json`` against ``fixtures/<category>.json``.
@@ -273,13 +303,17 @@ class FixtureDiffTest(unittest.TestCase):
             str(SRD / (cat + ".json")),
             str(FIXTURES / (cat + ".json")),
         )
-        header = "{} difference(s) between {} (original) and fixtures/{} (fixture):".format(
-            len(diffs), cat + ".json", cat + ".json")
+        header = (
+            "{} difference(s) between {} (original) and fixtures/{} (fixture):".format(
+                len(diffs), cat + ".json", cat + ".json"
+            )
+        )
         return diffs, header + "\n" + "\n".join(diff_values.format_diffs(diffs))
 
 
 def _install_fixture_tests():
     for cat in CATEGORIES:
+
         def make(cat=cat):
             def test(self):
                 fixture = FIXTURES / (cat + ".json")
@@ -294,23 +328,34 @@ def _install_fixture_tests():
                 found = {d["path"] for d in diffs}
                 expected = set(EXPECTED_DIFFS[cat])
                 if not diffs:
-                    problems.append("no differences at all: the fixture is identical to the original")
+                    problems.append(
+                        "no differences at all: the fixture is identical to the original"
+                    )
                 for path in sorted(expected - found):
-                    problems.append("property never changed by the fixture: {}".format(path))
+                    problems.append(
+                        "property never changed by the fixture: {}".format(path)
+                    )
                 for path in sorted(found - expected):
-                    problems.append("unexpected change not accounted for in the fixture plan: {}".format(path))
+                    problems.append(
+                        "unexpected change not accounted for in the fixture plan: {}".format(
+                            path
+                        )
+                    )
 
                 self.fail(
                     "fixture diff for {}:\n\n{}\n\nproblems:\n{}".format(
-                        cat, report,
-                        "\n".join("  - " + p for p in problems)))
+                        cat, report, "\n".join("  - " + p for p in problems)
+                    )
+                )
 
             test.__name__ = "test_diff_" + cat
             test.__doc__ = (
                 "Diff {} against fixtures/{}; report every difference to "
                 "stdout and FAIL, since the fixture is intentionally "
-                "modified (one obvious change per property).".format(cat, cat))
+                "modified (one obvious change per property).".format(cat, cat)
+            )
             return test
+
         setattr(FixtureDiffTest, "test_diff_" + cat, make())
 
 

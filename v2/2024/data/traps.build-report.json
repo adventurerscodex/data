@@ -1,0 +1,15 @@
+{
+  "trap_count": 8,
+  "field_mapping": "2024 restructured traps with explicit metadata; NEW verbatim fills: threat <- '(Deadly|Nuisance) Trap' severity word(s) (Rolling Stone: 'Deadly or Nuisance'); level <- level range(s) (en-dash kept, ' or '-joined); trigger <- 'Trigger:' line (label dropped, wraps fused). description = 'Trigger: ...' + 'Duration: ...' + full 2024 entry body (prose, leading-space sub-paragraphs, At-Higher-Levels scaling table as header\\nrow\\n... block) -- strictly richer than the 2010s freeform descriptions, 2024 wording. isActive stays False; activeElements/constantElements/countermeasure/dynamicElements/effect/initiative stay '\"\"' (no 2024 data, as in the 2010s file).",
+  "roster_delta_vs_2010s": "11 (2010s) -> 8 (2024): 2 verbatim (Collapsing Roof, Falling Net); renamed: Fire-Breathing Statue -> Fire-Casting Statue, Pit (Hidden) -> Hidden Pit, Pit (Spiked) -> Spiked Pit, Poison Darts -> Poisoned Darts, Poison Needle -> Poisoned Needle, Rolling Sphere -> Rolling Stone; dropped: Pit (Locking), Pit (Simple), Sphere of Annihilation (no 2024 entry).",
+  "log": [
+    "Collapsing Roof: threat='Deadly' level='1–4' trigger='A creature crosses a trip wire'",
+    "Falling Net: threat='Nuisance' level='1–4' trigger='A creature crosses a trip wire'",
+    "Fire-Casting Statue: threat='Deadly' level='1–4' trigger='A creature moves onto a pressure plate'",
+    "Hidden Pit: threat='Nuisance' level='1–4' trigger='A creature moves onto the pit’s lid'",
+    "Poisoned Darts: threat='Deadly' level='1–4' trigger='A creature moves onto a pressure plate'",
+    "Poisoned Needle: threat='Nuisance' level='1–4' trigger='A creature opens the trap’s lock improperly or fails to disarm the trap'",
+    "Rolling Stone: threat='Deadly or Nuisance' level='11–16 or 17–20' trigger='A creature moves onto a pressure plate'",
+    "Spiked Pit: threat='Deadly' level='1–4' trigger='A creature moves onto the pit’s lid'"
+  ]
+}

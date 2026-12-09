@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  checks:
+    name: Python test gate + semgrep + black (runs make check)
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dev tools (semgrep, black)
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install semgrep
+          python -m pip install -r requirements-dev.txt
+
+      - name: Run checks (schemas, diff-tool base cases, semgrep, black fmt-check)
+        run: make check
+
+# The fixture diff tests (make diffs) are intentionally failing demonstrations:
+# tests/fixtures/*.json are corrupted copies of the v2/SRD files (one obvious
+# change per property) and test_diffs.FixtureDiffTest exists to print and
+# FAIL on those differences. They are therefore excluded from the CI gate and
+# available for manual runs.

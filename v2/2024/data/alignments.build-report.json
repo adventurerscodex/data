@@ -1,0 +1,14 @@
+{
+  "alignment_count": 9,
+  "log": [
+    "Lawful good (LG): from source 'Lawful Good' ('LG') -- case normalized to v2 convention",
+    "Neutral good (NG): from source 'Neutral Good' ('NG') -- case normalized to v2 convention",
+    "Chaotic good (CG): from source 'Chaotic Good' ('CG') -- case normalized to v2 convention",
+    "Lawful neutral (LN): from source 'Lawful Neutral' ('LN') -- case normalized to v2 convention",
+    "Neutral (N): from source 'Neutral' ('N') -- case normalized to v2 convention",
+    "Chaotic neutral (CN): from source 'Chaotic Neutral' ('CN') -- case normalized to v2 convention",
+    "Lawful evil (LE): from source 'Lawful Evil' ('LE') -- case normalized to v2 convention",
+    "Neutral evil (NE): from source 'Neutral Evil' ('NE') -- case normalized to v2 convention",
+    "Chaotic evil (CE): from source 'Chaotic Evil' ('CE') -- case normalized to v2 convention"
+  ]
+}

@@ -1,0 +1,621 @@
+{
+  "license": {
+    "license": [
+      "The System Reference Document 5.2.1 (“SRD 5.2.1”) is provided to you free of charge by Wizards of the Coast LLC (“Wizards”) under the terms of the Creative Commons Attribution 4.0 International License (“CC-BY-4.0”). You are free to use the content in this document in any manner permitted under CC-BY-4.0, provided that you include the following attribution statement in any of your work:",
+      "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+      "Please do not include any other attribution to Wizards or its parent or affiliates other than that provided above. You may, however, include a statement on your work indicating that it is “compatible with fifth edition” or “5E compatible.”",
+      "Section 5 of CC-BY-4.0 includes a Disclaimer of Warranties and Limitation of Liability that limits our liability to you."
+    ]
+  },
+  "values": {
+    "Acid": {
+      "cost": 25.0,
+      "currencyDenomination": "GP",
+      "description": "When you take the Attack action, you can replace one of your attacks with throwing a vial of Acid. Target one creature or object you can see within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or take 2d6 Acid damage.",
+      "name": "Acid",
+      "weight": 1
+    },
+    "Alchemist’s fire": {
+      "cost": 50.0,
+      "currencyDenomination": "GP",
+      "description": "When you take the Attack action, you can replace one of your attacks with throwing a flask of Alchemist’s Fire. Target one creature or object you can see within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or take 1d4 Fire damage and start burning (see “Rules Glossary”).",
+      "name": "Alchemist’s fire",
+      "weight": 1
+    },
+    "Antitoxin": {
+      "cost": 50.0,
+      "currencyDenomination": "GP",
+      "description": "As a Bonus Action, you can drink a vial of Antitoxin to gain Advantage on saving throws to avoid or end the Poisoned condition for 1 hour.",
+      "name": "Antitoxin",
+      "weight": 0.0
+    },
+    "Arcane focus crystal": {
+      "cost": 10.0,
+      "currencyDenomination": "GP",
+      "description": "An Arcane Focus takes one of the forms in the Arcane Focuses table and is bejeweled or carved to channel arcane magic. A Sorcerer, Warlock, or Wizard can use such an item as a Spellcasting Focus.",
+      "name": "Arcane focus crystal",
+      "weight": 1
+    },
+    "Arcane focus orb": {
+      "cost": 20.0,
+      "currencyDenomination": "GP",
+      "description": "An Arcane Focus takes one of the forms in the Arcane Focuses table and is bejeweled or carved to channel arcane magic. A Sorcerer, Warlock, or Wizard can use such an item as a Spellcasting Focus.",
+      "name": "Arcane focus orb",
+      "weight": 3
+    },
+    "Arcane focus rod": {
+      "cost": 10.0,
+      "currencyDenomination": "GP",
+      "description": "An Arcane Focus takes one of the forms in the Arcane Focuses table and is bejeweled or carved to channel arcane magic. A Sorcerer, Warlock, or Wizard can use such an item as a Spellcasting Focus.",
+      "name": "Arcane focus rod",
+      "weight": 2
+    },
+    "Arcane focus staff": {
+      "cost": 5.0,
+      "currencyDenomination": "GP",
+      "description": "An Arcane Focus takes one of the forms in the Arcane Focuses table and is bejeweled or carved to channel arcane magic. A Sorcerer, Warlock, or Wizard can use such an item as a Spellcasting Focus.",
+      "name": "Arcane focus staff",
+      "weight": 4
+    },
+    "Arcane focus wand": {
+      "cost": 10.0,
+      "currencyDenomination": "GP",
+      "description": "An Arcane Focus takes one of the forms in the Arcane Focuses table and is bejeweled or carved to channel arcane magic. A Sorcerer, Warlock, or Wizard can use such an item as a Spellcasting Focus.",
+      "name": "Arcane focus wand",
+      "weight": 1
+    },
+    "Arrows (20)": {
+      "cost": 1.0,
+      "currencyDenomination": "GP",
+      "description": "Ammunition is required by a weapon that has the Ammunition property. A weapon’s description specifies the type of ammunition used by the weapon. The Ammunition table lists the different types and the amount you get when you buy them. The table also lists the item that is typically used to store each type; storage must be bought separately.",
+      "name": "Arrows (20)",
+      "weight": 1
+    },
+    "Backpack": {
+      "cost": 2.0,
+      "currencyDenomination": "GP",
+      "description": "A Backpack holds up to 30 pounds within 1 cubic foot. It can also serve as a saddlebag.",
+      "name": "Backpack",
+      "weight": 5
+    },
+    "Ball bearings": {
+      "cost": 1.0,
+      "currencyDenomination": "GP",
+      "description": "As a Utilize action, you can spill Ball Bearings from their pouch. They spread to cover a level, 10-foot-square area within 10 feet of yourself. A creature that enters this area for the first time on a turn must succeed on a DC 10 Dexterity saving throw or have the Prone condition. It takes 10 minutes to recover the Ball Bearings.",
+      "name": "Ball bearings",
+      "weight": 2
+    },
+    "Barrel": {
+      "cost": 2.0,
+      "currencyDenomination": "GP",
+      "description": "A Barrel holds up to 40 gallons of liquid or up to 4 cubic feet of dry goods.",
+      "name": "Barrel",
+      "weight": 70
+    },
+    "Basket": {
+      "cost": 4.0,
+      "currencyDenomination": "SP",
+      "description": "A Basket holds up to 40 pounds within 2 cubic feet.",
+      "name": "Basket",
+      "weight": 2
+    },
+    "Bedroll": {
+      "cost": 1.0,
+      "currencyDenomination": "GP",
+      "description": "A Bedroll sleeps one Small or Medium creature. While in a Bedroll, you automatically succeed on saving throws against extreme cold (see “Gameplay Toolbox”).",
+      "name": "Bedroll",
+      "weight": 7
+    },
+    "Bell": {
+      "cost": 1.0,
+      "currencyDenomination": "GP",
+      "description": "When rung as a Utilize action, a Bell produces a sound that can be heard up to 60 feet away.",
+      "name": "Bell",
+      "weight": 0.0
+    },
+    "Blanket": {
+      "cost": 5.0,
+      "currencyDenomination": "SP",
+      "description": "While wrapped in a blanket, you have Advantage on saving throws against extreme cold (see “Gameplay Toolbox”).",
+      "name": "Blanket",
+      "weight": 3
+    },
+    "Block and tackle": {
+      "cost": 1.0,
+      "currencyDenomination": "GP",
+      "description": "A Block and Tackle allows you to hoist up to four times the weight you can normally lift.",
+      "name": "Block and tackle",
+      "weight": 5
+    },
+    "Bolts (20)": {
+      "cost": 1.0,
+      "currencyDenomination": "GP",
+      "description": "Ammunition is required by a weapon that has the Ammunition property. A weapon’s description specifies the type of ammunition used by the weapon. The Ammunition table lists the different types and the amount you get when you buy them. The table also lists the item that is typically used to store each type; storage must be bought separately.",
+      "name": "Bolts (20)",
+      "weight": 1.5
+    },
+    "Book": {
+      "cost": 25.0,
+      "currencyDenomination": "GP",
+      "description": "A Book contains fiction or nonfiction. If you consult an accurate nonfiction Book about its topic, you gain a +5 bonus to Intelligence (Arcana, History, Nature, or Religion) checks you make about that topic.",
+      "name": "Book",
+      "weight": 5
+    },
+    "Bottle glass": {
+      "cost": 2.0,
+      "currencyDenomination": "GP",
+      "description": "A Glass Bottle holds up to 11/2 pints.",
+      "name": "Bottle glass",
+      "weight": 2
+    },
+    "Bucket": {
+      "cost": 5.0,
+      "currencyDenomination": "CP",
+      "description": "A Bucket holds up to half a cubic foot of contents.",
+      "name": "Bucket",
+      "weight": 2
+    },
+    "Bullets firearm (10)": {
+      "cost": 3.0,
+      "currencyDenomination": "GP",
+      "description": "Ammunition is required by a weapon that has the Ammunition property. A weapon’s description specifies the type of ammunition used by the weapon. The Ammunition table lists the different types and the amount you get when you buy them. The table also lists the item that is typically used to store each type; storage must be bought separately.",
+      "name": "Bullets firearm (10)",
+      "weight": 2
+    },
+    "Bullets sling (20)": {
+      "cost": 4.0,
+      "currencyDenomination": "CP",
+      "description": "Ammunition is required by a weapon that has the Ammunition property. A weapon’s description specifies the type of ammunition used by the weapon. The Ammunition table lists the different types and the amount you get when you buy them. The table also lists the item that is typically used to store each type; storage must be bought separately.",
+      "name": "Bullets sling (20)",
+      "weight": 1.5
+    },
+    "Caltrops": {
+      "cost": 1.0,
+      "currencyDenomination": "GP",
+      "description": "As a Utilize action, you can spread Caltrops from their bag to cover a 5-foot-square area within 5 feet of yourself. A creature that enters this area for the first time on a turn must succeed on a DC 15 Dexterity saving throw or take 1 Piercing damage and have its Speed reduced to 0 until the start of its next turn. It takes 10 minutes to recover the Caltrops.",
+      "name": "Caltrops",
+      "weight": 2
+    },
+    "Candle": {
+      "cost": 1.0,
+      "currencyDenomination": "CP",
+      "description": "For 1 hour, a lit Candle sheds Bright Light in a 5-foot radius and Dim Light for an additional 5 feet.",
+      "name": "Candle",
+      "weight": 0.0
+    },
+    "Case crossbow bolt": {
+      "cost": 1.0,
+      "currencyDenomination": "GP",
+      "description": "A Crossbow Bolt Case holds up to 20 Bolts.",
+      "name": "Case crossbow bolt",
+      "weight": 1
+    },
+    "Case map or scroll": {
+      "cost": 1.0,
+      "currencyDenomination": "GP",
+      "description": "A Map or Scroll Case holds up to 10 sheets of paper or 5 sheets of parchment.",
+      "name": "Case map or scroll",
+      "weight": 1
+    },
+    "Chain": {
+      "cost": 5.0,
+      "currencyDenomination": "GP",
+      "description": "As a Utilize action, you can wrap a Chain around an unwilling creature within 5 feet of yourself that has the Grappled, Incapacitated, or Restrained condition if you succeed on a DC 13 Strength (Athletics) check. If the creature’s legs are bound, the creature has the Restrained condition until it escapes. Escaping the Chain requires the creature to make a successful DC 18 Dexterity (Acrobatics) check as an action. Bursting the Chain requires a successful DC 20 Strength (Athletics) check as an action.",
+      "name": "Chain",
+      "weight": 10
+    },
+    "Chest": {
+      "cost": 5.0,
+      "currencyDenomination": "GP",
+      "description": "A Chest holds up to 12 cubic feet of contents.",
+      "name": "Chest",
+      "weight": 25
+    },
+    "Climber’s kit": {
+      "cost": 25.0,
+      "currencyDenomination": "GP",
+      "description": "A Climber’s Kit includes boot tips, gloves, pitons, and a harness. As a Utilize action, you can use the Climber’s Kit to anchor yourself; when you do, you can’t fall more than 25 feet from the anchor point, and you can’t move more than 25 feet from there without undoing the anchor as a Bonus Action.",
+      "name": "Climber’s kit",
+      "weight": 12
+    },
+    "Clothes fine": {
+      "cost": 15.0,
+      "currencyDenomination": "GP",
+      "description": "Fine Clothes are made of expensive fabrics and adorned with expertly crafted details. Some events and locations admit only people wearing these clothes.",
+      "name": "Clothes fine",
+      "weight": 6
+    },
+    "Clothes traveler’s": {
+      "cost": 2.0,
+      "currencyDenomination": "GP",
+      "description": "Traveler’s Clothes are resilient garments designed for travel in various environments.",
+      "name": "Clothes traveler’s",
+      "weight": 4
+    },
+    "Component pouch": {
+      "cost": 25.0,
+      "currencyDenomination": "GP",
+      "description": "A Component Pouch is watertight and filled with compartments that hold all the free Material components of your spells.",
+      "name": "Component pouch",
+      "weight": 2
+    },
+    "Costume": {
+      "cost": 5.0,
+      "currencyDenomination": "GP",
+      "description": "While wearing a Costume, you have Advantage on any ability check you make to impersonate the person or type of person it represents.",
+      "name": "Costume",
+      "weight": 4
+    },
+    "Crowbar": {
+      "cost": 2.0,
+      "currencyDenomination": "GP",
+      "description": "Using a Crowbar gives you Advantage on Strength checks where the Crowbar’s leverage can be applied.",
+      "name": "Crowbar",
+      "weight": 5
+    },
+    "Druidic focus sprig of mistletoe": {
+      "cost": 1.0,
+      "currencyDenomination": "GP",
+      "description": "A Druidic Focus takes one of the forms in the Druidic Focuses table and is carved, tied with ribbon, or painted to channel primal magic. A Druid or Ranger can use such an object as a Spellcasting Focus.",
+      "name": "Druidic focus sprig of mistletoe",
+      "weight": 0.0
+    },
+    "Druidic focus wooden staff": {
+      "cost": 5.0,
+      "currencyDenomination": "GP",
+      "description": "A Druidic Focus takes one of the forms in the Druidic Focuses table and is carved, tied with ribbon, or painted to channel primal magic. A Druid or Ranger can use such an object as a Spellcasting Focus.",
+      "name": "Druidic focus wooden staff",
+      "weight": 4
+    },
+    "Druidic focus yew wand": {
+      "cost": 10.0,
+      "currencyDenomination": "GP",
+      "description": "A Druidic Focus takes one of the forms in the Druidic Focuses table and is carved, tied with ribbon, or painted to channel primal magic. A Druid or Ranger can use such an object as a Spellcasting Focus.",
+      "name": "Druidic focus yew wand",
+      "weight": 1
+    },
+    "Flask": {
+      "cost": 2.0,
+      "currencyDenomination": "CP",
+      "description": "A Flask holds up to 1 pint.",
+      "name": "Flask",
+      "weight": 1
+    },
+    "Grappling hook": {
+      "cost": 2.0,
+      "currencyDenomination": "GP",
+      "description": "As a Utilize action, you can throw the Grappling Hook at a railing, a ledge, or another catch within 50 feet of yourself, and the hook catches on if you succeed on a DC 13 Dexterity (Acrobatics) check. If you tied a Rope to the hook, you can then climb it.",
+      "name": "Grappling hook",
+      "weight": 4
+    },
+    "Healer’s kit": {
+      "cost": 5.0,
+      "currencyDenomination": "GP",
+      "description": "A Healer’s Kit has ten uses. As a Utilize action, you can expend one of its uses to stabilize an Unconscious creature that has 0 Hit Points without needing to make a Wisdom (Medicine) check.",
+      "name": "Healer’s kit",
+      "weight": 3
+    },
+    "Holy symbol amulet": {
+      "cost": 5.0,
+      "currencyDenomination": "GP",
+      "description": "A Holy Symbol takes one of the forms in the Holy Symbol table and is bejeweled or painted to channel divine magic. A Cleric or Paladin can use a Holy Symbol as a Spellcasting Focus. The table indicates whether a Holy Symbol needs to be held, worn, or borne on fabric (such as a tabard or banner) or a Shield.",
+      "name": "Holy symbol amulet",
+      "weight": 1
+    },
+    "Holy symbol emblem": {
+      "cost": 5.0,
+      "currencyDenomination": "GP",
+      "description": "A Holy Symbol takes one of the forms in the Holy Symbol table and is bejeweled or painted to channel divine magic. A Cleric or Paladin can use a Holy Symbol as a Spellcasting Focus. The table indicates whether a Holy Symbol needs to be held, worn, or borne on fabric (such as a tabard or banner) or a Shield.",
+      "name": "Holy symbol emblem",
+      "weight": 0.0
+    },
+    "Holy symbol reliquary": {
+      "cost": 5.0,
+      "currencyDenomination": "GP",
+      "description": "A Holy Symbol takes one of the forms in the Holy Symbol table and is bejeweled or painted to channel divine magic. A Cleric or Paladin can use a Holy Symbol as a Spellcasting Focus. The table indicates whether a Holy Symbol needs to be held, worn, or borne on fabric (such as a tabard or banner) or a Shield.",
+      "name": "Holy symbol reliquary",
+      "weight": 2
+    },
+    "Holy water": {
+      "cost": 25.0,
+      "currencyDenomination": "GP",
+      "description": "When you take the Attack action, you can replace one of your attacks with throwing a flask of Holy Water. Target one creature you can see within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or take 2d8 Radiant damage if it is a Fiend or an Undead.",
+      "name": "Holy water",
+      "weight": 1
+    },
+    "Hunting trap": {
+      "cost": 5.0,
+      "currencyDenomination": "GP",
+      "description": "As a Utilize action, you can set a Hunting Trap, which is a sawtooth steel ring that snaps shut when a creature steps on a pressure plate in the center. The trap is affixed by a heavy chain to an immobile object, such as a tree or a spike driven into the ground. A creature that steps on the plate must succeed on a DC 13 Dexterity saving throw or take 1d4 Piercing damage and have its Speed reduced to 0 until the start of its next turn. Thereafter, until the creature breaks free of the trap, its movement is limited by the length of the chain (typically 3 feet). A creature can use its action to make a DC 13 Strength (Athletics) check, freeing itself or another creature within its reach on a success. Each failed check deals 1 Piercing damage to the trapped creature.",
+      "name": "Hunting trap",
+      "weight": 25
+    },
+    "Ink": {
+      "cost": 10.0,
+      "currencyDenomination": "GP",
+      "description": "Ink comes in a 1-ounce bottle, which provides enough ink to write about 500 pages.",
+      "name": "Ink",
+      "weight": 0.0
+    },
+    "Ink pen": {
+      "cost": 2.0,
+      "currencyDenomination": "CP",
+      "description": "Using Ink, an Ink Pen is used to write or draw.",
+      "name": "Ink pen",
+      "weight": 0.0
+    },
+    "Jug": {
+      "cost": 2.0,
+      "currencyDenomination": "CP",
+      "description": "A Jug holds up to 1 gallon.",
+      "name": "Jug",
+      "weight": 4
+    },
+    "Ladder": {
+      "cost": 1.0,
+      "currencyDenomination": "SP",
+      "description": "A Ladder is 10 feet tall. You must climb to move up or down it.",
+      "name": "Ladder",
+      "weight": 25
+    },
+    "Lamp": {
+      "cost": 5.0,
+      "currencyDenomination": "SP",
+      "description": "A Lamp burns Oil as fuel to cast Bright Light in a 15-foot radius and Dim Light for an additional 30 feet.",
+      "name": "Lamp",
+      "weight": 1
+    },
+    "Lantern bullseye": {
+      "cost": 10.0,
+      "currencyDenomination": "GP",
+      "description": "A Bullseye Lantern burns Oil as fuel to cast Bright Light in a 60-foot Cone and Dim Light for an additional 60 feet.",
+      "name": "Lantern bullseye",
+      "weight": 2
+    },
+    "Lantern hooded": {
+      "cost": 5.0,
+      "currencyDenomination": "GP",
+      "description": "A Hooded Lantern burns Oil as fuel to cast Bright Light in a 30-foot radius and Dim Light for an additional 30 feet. As a Bonus Action, you can lower the hood, reducing the light to Dim Light in a 5-foot radius, or raise it again.",
+      "name": "Lantern hooded",
+      "weight": 2
+    },
+    "Lock": {
+      "cost": 10.0,
+      "currencyDenomination": "GP",
+      "description": "A Lock comes with a key. Without the key, a creature can use Thieves’ Tools to pick this Lock with a successful DC 15 Dexterity (Sleight of Hand) check.",
+      "name": "Lock",
+      "weight": 1
+    },
+    "Magnifying glass": {
+      "cost": 100.0,
+      "currencyDenomination": "GP",
+      "description": "A Magnifying Glass grants Advantage on any ability check made to appraise or inspect a highly detailed item. Lighting a fire with a Magnifying Glass requires light as bright as sunlight to focus, tinder to ignite, and about 5 minutes for the fire to ignite.",
+      "name": "Magnifying glass",
+      "weight": 0.0
+    },
+    "Manacles": {
+      "cost": 2.0,
+      "currencyDenomination": "GP",
+      "description": "As a Utilize action, you can use Manacles to bind an unwilling Small or Medium creature within 5 feet of yourself that has the Grappled, Incapacitated, or Restrained condition if you succeed on a DC 13 Dexterity (Sleight of Hand) check. While bound, a creature has Disadvantage on attack rolls, and the creature is Restrained if the Manacles are attached to a chain or hook that is fixed in place. Escaping the Manacles requires a successful DC 20 Dexterity (Sleight of Hand) check as an action. Bursting them requires a successful DC 25 Strength (Athletics) check as an action. Each set of Manacles comes with a key. Without the key, a creature can use Thieves’ Tools to pick the Manacles’ lock with a successful DC 15 Dexterity (Sleight of Hand) check.",
+      "name": "Manacles",
+      "weight": 6
+    },
+    "Map": {
+      "cost": 1.0,
+      "currencyDenomination": "GP",
+      "description": "If you consult an accurate Map, you gain a +5 bonus to Wisdom (Survival) checks you make to find your way in the place represented on it.",
+      "name": "Map",
+      "weight": 0.0
+    },
+    "Mirror": {
+      "cost": 5.0,
+      "currencyDenomination": "GP",
+      "description": "A handheld steel Mirror is useful for personal cosmetics but also for peeking around corners and reflecting light as a signal.",
+      "name": "Mirror",
+      "weight": 0.5
+    },
+    "Needles (50)": {
+      "cost": 1.0,
+      "currencyDenomination": "GP",
+      "description": "Ammunition is required by a weapon that has the Ammunition property. A weapon’s description specifies the type of ammunition used by the weapon. The Ammunition table lists the different types and the amount you get when you buy them. The table also lists the item that is typically used to store each type; storage must be bought separately.",
+      "name": "Needles (50)",
+      "weight": 1
+    },
+    "Net": {
+      "cost": 1.0,
+      "currencyDenomination": "GP",
+      "description": "When you take the Attack action, you can replace one of your attacks with throwing a Net. Target a creature you can see within 15 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or have the Restrained condition until it escapes. The target succeeds automatically if it is Huge or larger. To escape, the target or a creature within 5 feet of it must take an action to make a DC 10 Strength (Athletics) check, freeing the Restrained creature on a success. Destroying the Net (AC 10; 5 HP; Immunity to Bludgeoning, Poison, and Psychic damage) also frees the target, ending the effect.",
+      "name": "Net",
+      "weight": 3
+    },
+    "Oil": {
+      "cost": 1.0,
+      "currencyDenomination": "SP",
+      "description": "You can douse a creature, object, or space with Oil or use it as fuel, as detailed below. Dousing a Creature or an Object. When you take the Attack action, you can replace one of your attacks with throwing an Oil flask. Target one creature or object within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or be covered in oil. If the target takes Fire damage before the oil dries (after 1 minute), the target takes an extra 5 Fire damage from burning oil. Dousing a Space. You can take the Utilize action to pour an Oil flask on level ground to cover a 5-foot-square area within 5 feet of yourself. If lit, the oil burns until the end of the turn 2 rounds from when the oil was lit (or 12 seconds) and deals 5 Fire damage to any creature that enters the area or ends its turn there. A creature can take this damage only once per turn. Fuel. Oil serves as fuel for Lamps and Lanterns. Once lit, a flask of Oil burns for 6 hours in a Lamp or Lantern. That duration doesn’t need to be consecutive; you can extinguish the burning Oil (as a Utilize action) and rekindle it again until it has burned for a total of 6 hours.",
+      "name": "Oil",
+      "weight": 1
+    },
+    "Paper": {
+      "cost": 2.0,
+      "currencyDenomination": "SP",
+      "description": "One sheet of Paper can hold about 250 handwritten words.",
+      "name": "Paper",
+      "weight": 0.0
+    },
+    "Parchment": {
+      "cost": 1.0,
+      "currencyDenomination": "SP",
+      "description": "One sheet of Parchment can hold about 250 handwritten words.",
+      "name": "Parchment",
+      "weight": 0.0
+    },
+    "Perfume": {
+      "cost": 5.0,
+      "currencyDenomination": "GP",
+      "description": "Perfume comes in a 4-ounce vial. For 1 hour after applying Perfume to yourself, you have Advantage on Charisma (Persuasion) checks made to influence an Indifferent Humanoid within 5 feet of yourself.",
+      "name": "Perfume",
+      "weight": 0.0
+    },
+    "Poison basic": {
+      "cost": 100.0,
+      "currencyDenomination": "GP",
+      "description": "As a Bonus Action, you can use a vial of Basic Poison to coat one weapon or up to three pieces of ammunition. A creature that takes Piercing or Slashing damage from the poisoned weapon or ammunition takes an extra 1d4 Poison damage. Once applied, the poison retains potency for 1 minute or until its damage is dealt, whichever comes first.",
+      "name": "Poison basic",
+      "weight": 0.0
+    },
+    "Pole": {
+      "cost": 5.0,
+      "currencyDenomination": "CP",
+      "description": "A Pole is 10 feet long. You can use it to touch something up to 10 feet away. If you must make a Strength (Athletics) check as part of a High or Long Jump, you can use the Pole to vault, giving yourself Advantage on the check.",
+      "name": "Pole",
+      "weight": 7
+    },
+    "Pot iron": {
+      "cost": 2.0,
+      "currencyDenomination": "GP",
+      "description": "An Iron Pot holds up to 1 gallon.",
+      "name": "Pot iron",
+      "weight": 10
+    },
+    "Potion of healing": {
+      "cost": 50.0,
+      "currencyDenomination": "GP",
+      "description": "This potion is a magic item. As a Bonus Action, you can drink it or administer it to another creature within 5 feet of yourself. The creature that drinks the magical red fluid in this vial regains 2d4 + 2 Hit Points.",
+      "name": "Potion of healing",
+      "weight": 0.5
+    },
+    "Pouch": {
+      "cost": 5.0,
+      "currencyDenomination": "SP",
+      "description": "A Pouch holds up to 6 pounds within one-fifth of a cubic foot.",
+      "name": "Pouch",
+      "weight": 1
+    },
+    "Quiver": {
+      "cost": 1.0,
+      "currencyDenomination": "GP",
+      "description": "A Quiver holds up to 20 Arrows.",
+      "name": "Quiver",
+      "weight": 1
+    },
+    "Ram portable": {
+      "cost": 4.0,
+      "currencyDenomination": "GP",
+      "description": "You can use a Portable Ram to break down doors. When doing so, you gain a +4 bonus to the Strength check. One other character can help you use the ram, giving you Advantage on this check.",
+      "name": "Ram portable",
+      "weight": 35
+    },
+    "Rations": {
+      "cost": 5.0,
+      "currencyDenomination": "SP",
+      "description": "Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See “Malnutrition” in “Rules Glossary” for the risks of not eating.",
+      "name": "Rations",
+      "weight": 2
+    },
+    "Robe": {
+      "cost": 1.0,
+      "currencyDenomination": "GP",
+      "description": "A Robe has vocational or ceremonial significance. Some events and locations admit only people wearing a Robe bearing certain colors or symbols.",
+      "name": "Robe",
+      "weight": 4
+    },
+    "Rope": {
+      "cost": 1.0,
+      "currencyDenomination": "GP",
+      "description": "As a Utilize action, you can tie a knot with Rope if you succeed on a DC 10 Dexterity (Sleight of Hand) check. The Rope can be burst with a successful DC 20 Strength (Athletics) check. You can bind an unwilling creature with the Rope only if the creature has the Grappled, Incapacitated, or Restrained condition. If the creature’s legs are bound, the creature has the Restrained condition until it escapes. Escaping the Rope requires the creature to make a successful DC 15 Dexterity (Acrobatics) check as an action.",
+      "name": "Rope",
+      "weight": 5
+    },
+    "Sack": {
+      "cost": 1.0,
+      "currencyDenomination": "CP",
+      "description": "A Sack holds up to 30 pounds within 1 cubic foot.",
+      "name": "Sack",
+      "weight": 0.5
+    },
+    "Shovel": {
+      "cost": 2.0,
+      "currencyDenomination": "GP",
+      "description": "Working for 1 hour, you can use a Shovel to dig a hole that is 5 feet on each side in soil or similar material.",
+      "name": "Shovel",
+      "weight": 5
+    },
+    "Signal whistle": {
+      "cost": 5.0,
+      "currencyDenomination": "CP",
+      "description": "When blown as a Utilize action, a Signal Whistle produces a sound that can be heard up to 600 feet away. Spell Scroll (Cantrip, 30 GP; Level 1, 50 GP) A Spell Scroll (Cantrip) or Spell Scroll (Level 1) is a magic item that bears the words of a cantrip or level 1 spell, respectively, determined by the scroll’s creator. If the spell is on your class’s spell list, you can read the scroll and cast the spell using its normal casting time and without providing any Material components. If the spell requires a saving throw or an attack roll, the spell save DC is 13, and the attack bonus is +5. The scroll disintegrates when the casting is completed.",
+      "name": "Signal whistle",
+      "weight": 0.0
+    },
+    "Spell scroll (cantrip)": {
+      "cost": 30.0,
+      "currencyDenomination": "GP",
+      "description": "",
+      "name": "Spell scroll (cantrip)",
+      "weight": 0.0
+    },
+    "Spell scroll (level 1)": {
+      "cost": 50.0,
+      "currencyDenomination": "GP",
+      "description": "",
+      "name": "Spell scroll (level 1)",
+      "weight": 0.0
+    },
+    "Spikes iron": {
+      "cost": 1.0,
+      "currencyDenomination": "GP",
+      "description": "Iron Spikes come in bundles of ten. As a Utilize action, you can use a blunt object, such as a Light Hammer, to hammer a spike into wood, earth, or a similar material. You can do so to jam a door shut or to then tie a Rope or Chain to the Spike.",
+      "name": "Spikes iron",
+      "weight": 5
+    },
+    "Spyglass": {
+      "cost": 1000.0,
+      "currencyDenomination": "GP",
+      "description": "Objects viewed through a Spyglass are magnified to twice their size.",
+      "name": "Spyglass",
+      "weight": 1
+    },
+    "String": {
+      "cost": 1.0,
+      "currencyDenomination": "SP",
+      "description": "String is 10 feet long. You can tie a knot in it as a Utilize action.",
+      "name": "String",
+      "weight": 0.0
+    },
+    "Tent": {
+      "cost": 2.0,
+      "currencyDenomination": "GP",
+      "description": "A Tent sleeps up to two Small or Medium creatures.",
+      "name": "Tent",
+      "weight": 20
+    },
+    "Tinderbox": {
+      "cost": 5.0,
+      "currencyDenomination": "SP",
+      "description": "A Tinderbox is a small container holding flint, fire steel, and tinder (usually dry cloth soaked in light oil) used to kindle a fire. Using it to light a Candle, Lamp, Lantern, or Torch—or anything else with exposed fuel—takes a Bonus Action. Lighting any other fire takes 1 minute.",
+      "name": "Tinderbox",
+      "weight": 1
+    },
+    "Torch": {
+      "cost": 1.0,
+      "currencyDenomination": "CP",
+      "description": "A Torch burns for 1 hour, casting Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. When you take the Attack action, you can attack with the Torch, using it as a Simple Melee weapon. On a hit, the target takes 1 Fire damage.",
+      "name": "Torch",
+      "weight": 1
+    },
+    "Vial": {
+      "cost": 1.0,
+      "currencyDenomination": "GP",
+      "description": "A Vial holds up to 4 ounces.",
+      "name": "Vial",
+      "weight": 0.0
+    },
+    "Waterskin": {
+      "cost": 2.0,
+      "currencyDenomination": "SP",
+      "description": "A Waterskin holds up to 4 pints. If you don’t drink sufficient water, you risk dehydration (see “Rules Glossary”).",
+      "name": "Waterskin",
+      "weight": 5
+    }
+  }
+}

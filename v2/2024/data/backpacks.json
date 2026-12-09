@@ -1,0 +1,274 @@
+{
+  "values": {
+    "Burglar’s Pack": [
+      {
+        "count": 1,
+        "name": "Backpack"
+      },
+      {
+        "count": 1,
+        "name": "Ball bearings"
+      },
+      {
+        "count": 1,
+        "name": "Bell"
+      },
+      {
+        "count": 10,
+        "name": "Candle"
+      },
+      {
+        "count": 1,
+        "name": "Crowbar"
+      },
+      {
+        "count": 1,
+        "name": "Hooded lantern"
+      },
+      {
+        "count": 7,
+        "name": "Oil"
+      },
+      {
+        "count": 5,
+        "name": "Rations"
+      },
+      {
+        "count": 1,
+        "name": "Rope"
+      },
+      {
+        "count": 1,
+        "name": "Tinderbox"
+      },
+      {
+        "count": 1,
+        "name": "Waterskin"
+      }
+    ],
+    "Diplomat’s Pack": [
+      {
+        "count": 1,
+        "name": "Chest"
+      },
+      {
+        "count": 1,
+        "name": "Fine clothes"
+      },
+      {
+        "count": 1,
+        "name": "Ink"
+      },
+      {
+        "count": 5,
+        "name": "Ink pen"
+      },
+      {
+        "count": 1,
+        "name": "Lamp"
+      },
+      {
+        "count": 2,
+        "name": "Map or scroll case"
+      },
+      {
+        "count": 4,
+        "name": "Oil"
+      },
+      {
+        "count": 5,
+        "name": "Paper"
+      },
+      {
+        "count": 5,
+        "name": "Parchment"
+      },
+      {
+        "count": 1,
+        "name": "Perfume"
+      },
+      {
+        "count": 1,
+        "name": "Tinderbox"
+      }
+    ],
+    "Dungeoneer’s Pack": [
+      {
+        "count": 1,
+        "name": "Backpack"
+      },
+      {
+        "count": 1,
+        "name": "Caltrops"
+      },
+      {
+        "count": 1,
+        "name": "Crowbar"
+      },
+      {
+        "count": 2,
+        "name": "Oil"
+      },
+      {
+        "count": 10,
+        "name": "Rations"
+      },
+      {
+        "count": 1,
+        "name": "Rope"
+      },
+      {
+        "count": 1,
+        "name": "Tinderbox"
+      },
+      {
+        "count": 10,
+        "name": "Torch"
+      },
+      {
+        "count": 1,
+        "name": "Waterskin"
+      }
+    ],
+    "Entertainer’s Pack": [
+      {
+        "count": 1,
+        "name": "Backpack"
+      },
+      {
+        "count": 1,
+        "name": "Bedroll"
+      },
+      {
+        "count": 1,
+        "name": "Bell"
+      },
+      {
+        "count": 1,
+        "name": "Bullseye lantern"
+      },
+      {
+        "count": 3,
+        "name": "Costume"
+      },
+      {
+        "count": 1,
+        "name": "Mirror"
+      },
+      {
+        "count": 8,
+        "name": "Oil"
+      },
+      {
+        "count": 9,
+        "name": "Rations"
+      },
+      {
+        "count": 1,
+        "name": "Tinderbox"
+      },
+      {
+        "count": 1,
+        "name": "Waterskin"
+      }
+    ],
+    "Explorer’s Pack": [
+      {
+        "count": 1,
+        "name": "Backpack"
+      },
+      {
+        "count": 1,
+        "name": "Bedroll"
+      },
+      {
+        "count": 2,
+        "name": "Oil"
+      },
+      {
+        "count": 10,
+        "name": "Rations"
+      },
+      {
+        "count": 1,
+        "name": "Rope"
+      },
+      {
+        "count": 1,
+        "name": "Tinderbox"
+      },
+      {
+        "count": 10,
+        "name": "Torch"
+      },
+      {
+        "count": 1,
+        "name": "Waterskin"
+      }
+    ],
+    "Priest’s Pack": [
+      {
+        "count": 1,
+        "name": "Backpack"
+      },
+      {
+        "count": 1,
+        "name": "Blanket"
+      },
+      {
+        "count": 1,
+        "name": "Holy water"
+      },
+      {
+        "count": 1,
+        "name": "Lamp"
+      },
+      {
+        "count": 7,
+        "name": "Rations"
+      },
+      {
+        "count": 1,
+        "name": "Robe"
+      },
+      {
+        "count": 1,
+        "name": "Tinderbox"
+      }
+    ],
+    "Scholar’s Pack": [
+      {
+        "count": 1,
+        "name": "Backpack"
+      },
+      {
+        "count": 1,
+        "name": "Book"
+      },
+      {
+        "count": 1,
+        "name": "Ink"
+      },
+      {
+        "count": 1,
+        "name": "Ink pen"
+      },
+      {
+        "count": 1,
+        "name": "Lamp"
+      },
+      {
+        "count": 10,
+        "name": "Oil"
+      },
+      {
+        "count": 10,
+        "name": "Parchment"
+      },
+      {
+        "count": 1,
+        "name": "Tinderbox"
+      }
+    ]
+  }
+}
