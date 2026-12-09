@@ -31,10 +31,14 @@ RAW_CSV = HERE.parent / "data" / "spells.raw.csv"
 OUT_JSON = HERE.parent / "data" / "spells.json"
 OUT_REPORT = HERE.parent / "data" / "spells.build-report.json"
 
-# Transcribed verbatim from SRD_CC_v5.2.1.pdf, page 1 ("Legal
-# Information"). This is fixed boilerplate, not per-spell content pulled
-# through the noisy extraction pipeline, so it is typed directly here
-# rather than parsed.
+# The SRD 5.2.1 license: transcribed verbatim from SRD_CC_v5.2.1.pdf,
+# page 1 ("Legal Information") — the two CC-BY-4.0 paragraphs only (the
+# grant/attribution paragraph and the attribution statement). The two
+# paragraphs that follow them on page 1 are NOT part of the license —
+# they are disclaimers that appear below it in the PDF ("Please do not
+# include any other attribution..." and "Section 5 of CC-BY-4.0 includes
+# a Disclaimer of Warranties...") and are intentionally omitted here.
+# Fixed boilerplate, so it is typed directly rather than parsed.
 LICENSE_PARAGRAPHS = [
     'The System Reference Document 5.2.1 (“SRD 5.2.1”) is provided to '
     'you free of charge by Wizards of the Coast LLC (“Wizards”) under '
@@ -47,12 +51,6 @@ LICENSE_PARAGRAPHS = [
     'https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the '
     'Creative Commons Attribution 4.0 International License, available at '
     'https://creativecommons.org/licenses/by/4.0/legalcode.',
-    'Please do not include any other attribution to Wizards or its parent '
-    'or affiliates other than that provided above. You may, however, '
-    'include a statement on your work indicating that it is “compatible '
-    'with fifth edition” or “5E compatible.”',
-    'Section 5 of CC-BY-4.0 includes a Disclaimer of Warranties and '
-    'Limitation of Liability that limits our liability to you.',
 ]
 
 ABILITY_ABBR = {

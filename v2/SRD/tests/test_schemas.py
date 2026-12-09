@@ -25,18 +25,52 @@ Design contract (per the task):
   exact number of items. Only the *element* types and *key* shapes of lists and
   objects are checked.
 
-The suite reads only the fixed 32 files in this directory (16 categories x 2
-suffixes) and nothing else. It uses only the Python standard library.
+The suite reads exactly 32 data files (16 categories x 2 suffixes) from a
+single data directory and nothing else. It uses only the Python standard
+library.
+
+The data directory is an *input*, not an assumption. It is resolved, in
+priority order, to:
+
+1. The first positional argument when the module is run directly and that
+   argument is an existing directory:
+       python3 test_schemas.py /path/to/srd_data
+   (a positional argument that is a test selector rather than a directory is
+   left for unittest); or
+2. The ``SRD_DATA_DIR`` environment variable:
+       SRD_DATA_DIR=/path/to/srd_data python3 -m unittest test_schemas
+   (this is the form the Makefile/CI can target without argv ambiguity); or
+3. The default: the parent of this tests/ directory (``v2/SRD``).
 """
 
 import json
+import os
 import unittest
 from pathlib import Path
 
-# The SRD data directory is the parent of this tests/ directory.
-SRD = Path(__file__).resolve().parent.parent
+# Default data directory: the parent of this tests/ directory (v2/SRD).
+DEFAULT_DATA_DIR = Path(__file__).resolve().parent.parent
+
+# Populated (only) when the module is run directly with a data-directory arg.
+_CLI_DATA_DIR = None
 
 SUFFIXES = (".json", ".min.json")
+
+
+def set_data_dir(directory):
+    """Override the data directory from a direct CLI invocation."""
+    global _CLI_DATA_DIR
+    _CLI_DATA_DIR = Path(directory)
+
+
+def data_dir():
+    """Resolve the data directory: CLI override > $SRD_DATA_DIR > default."""
+    if _CLI_DATA_DIR is not None:
+        return _CLI_DATA_DIR
+    env = os.environ.get("SRD_DATA_DIR")
+    if env:
+        return Path(env)
+    return DEFAULT_DATA_DIR
 
 
 # --------------------------------------------------------------------------- #
@@ -64,8 +98,11 @@ class BaseSchemaTest(unittest.TestCase):
     licensed = True
 
     # -- file handling ----------------------------------------------------- #
+    def data_dir(self):
+        return data_dir()
+
     def path(self, suffix):
-        return SRD / (self.category + suffix)
+        return self.data_dir() / (self.category + suffix)
 
     def load(self, suffix):
         with self.path(suffix).open(encoding="utf-8") as handle:
@@ -544,4 +581,13 @@ class TestTraps(FlatRecordTest):
 
 
 if __name__ == "__main__":
+    import sys
+
+    # Support `python3 test_schemas.py <data-dir> [selectors...]`. The first
+    # argument is a data directory only if it names an existing directory;
+    # otherwise it is a unittest selector and the default directory applies.
+    args = sys.argv[1:]
+    if args and Path(args[0]).is_dir():
+        set_data_dir(args[0])
+        sys.argv = [sys.argv[0]] + args[1:]
     unittest.main()

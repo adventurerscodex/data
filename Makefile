@@ -23,6 +23,10 @@ PYTHON      ?= python3
 SEMGREP     ?= semgrep
 BLACK       ?= black
 SRD_TESTS   := v2/SRD/tests
+# Directory the schema tests read their data files from. Override to validate
+# a different SRD data tree, e.g.:  make schemas SRD_DATA_DIR=/path/to/srd
+# (relative paths are resolved against the make invocation directory).
+SRD_DATA_DIR ?= v2/SRD
 # Where semgrep looks. Override, e.g.:  make semgrep SEMGREP_PATHS=.
 SEMGREP_PATHS ?= $(SRD_TESTS)
 # Python files covered by black / fmt-check.
@@ -42,7 +46,7 @@ test: schemas
 	cd $(SRD_TESTS) && $(PYTHON) -m unittest test_diffs.DiffToolTest -v
 
 schemas:
-	cd $(SRD_TESTS) && $(PYTHON) -m unittest test_schemas -v
+	cd $(SRD_TESTS) && SRD_DATA_DIR="$(abspath $(SRD_DATA_DIR))" $(PYTHON) -m unittest test_schemas -v
 
 diffs:
 	@echo "NOTE: the 16 fixture diff tests fail by design (the fixtures are"

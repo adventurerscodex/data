@@ -1,0 +1,8 @@
+Completed
+
+- languages
+- backpacks (all diffs are the single apostrophe char)
+- feats (all diff is additions. grappler desc changed slightly)
+- proficiencies (at a glance they look the same)
+- tools (apostrophe different)
+- traps (seems correct)
